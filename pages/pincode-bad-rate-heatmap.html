@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India Pincode Bad-Rate Heatmap for Lending | Om Patel</title>
+<meta name="description" content="An internal lending risk map by Om Patel that shows how bad loan rates vary across India, built with FastAPI, Leaflet and GeoJSON.">
+<meta name="author" content="Om Patel">
+<link rel="canonical" href="https://ompatel01.github.io/Portfolio/pages/pincode-bad-rate-heatmap.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="India Pincode Bad-Rate Heatmap for Loan Portfolio Risk">
+<meta property="og:description" content="An internal lending risk map by Om Patel that shows how bad loan rates vary across India, built with FastAPI, Leaflet and GeoJSON.">
+<meta property="og:url" content="https://ompatel01.github.io/Portfolio/pages/pincode-bad-rate-heatmap.html">
+<meta property="og:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "India Pincode Bad-Rate Heatmap for Loan Portfolio Risk",
+  "description": "An internal lending risk map by Om Patel that shows how bad loan rates vary across India, built with FastAPI, Leaflet and GeoJSON.",
+  "url": "https://ompatel01.github.io/Portfolio/pages/pincode-bad-rate-heatmap.html",
+  "image": "https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Om Patel",
+    "url": "https://ompatel01.github.io/Portfolio/",
+    "jobTitle": "Risk Analytics Executive",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Ecofy"
+    }
+  },
+  "about": [
+    "Geospatial analytics",
+    "Credit risk",
+    "Loan portfolio monitoring"
+  ]
+}
+</script>
+<link rel="icon" href="../assets/images/om-patel.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/work-case-study.css">
+</head>
+<body>
+<header class="cs-top"><div class="cs-wrap">
+<a href="../index.html" class="cs-logo">Om Patel<span>.</span></a>
+<a href="../index.html#work">All Ecofy work</a>
+</div></header>
+<main class="cs-wrap">
+<h1>India Pincode Bad-Rate Heatmap for Loan Portfolio Risk</h1>
+<p class="cs-lead">An internal map at Ecofy that shows how the share of bad loans varies across India, so risk teams can see which areas drive portfolio risk.</p>
+<img class="cs-figure" src="../assets/images/work/pincode-bad-rate-heatmap.svg" width="800" height="400" alt="Coloured grids that get finer from state to district to pincode, green for low bad rates and red for high">
+<div class="table-wrap"><table class="cs-snapshot">
+<caption>Project snapshot</caption>
+<tbody>
+<tr><th scope="row">Role</th><td>Sole developer</td></tr>
+<tr><th scope="row">Problem</th><td>One national bad rate hides which regions and pincodes carry the risk</td></tr>
+<tr><th scope="row">Approach</th><td>Bad rates grouped by area and drawn on a green-to-red map</td></tr>
+<tr><th scope="row">Stack</th><td>FastAPI, Leaflet, OpenStreetMap, GeoJSON</td></tr>
+<tr><th scope="row">Design</th><td>State, city or district, and pincode levels, with lending product filters</td></tr>
+<tr><th scope="row">Results</th><td>No usage or coverage figures are published yet</td></tr>
+<tr><th scope="row">Links</th><td>Code and demo are private to Ecofy</td></tr>
+</tbody></table></div>
+<h2>How it works</h2>
+<ol>
+<li><strong>Data:</strong> loan records are grouped by lending product and location.</li>
+<li><strong>Metric:</strong> the bad rate is calculated for each area.</li>
+<li><strong>API:</strong> FastAPI serves the results to the map.</li>
+<li><strong>Map:</strong> Leaflet draws the areas over OpenStreetMap using GeoJSON boundaries.</li>
+<li><strong>Exploration:</strong> the design moves from state to district to pincode.</li>
+</ol>
+<p><strong>Where it can fail:</strong> wrong or missing pincodes, and areas with too few loans to give a stable rate.</p>
+<h2>Evaluation</h2>
+<p>This is a reporting tool, not a model. The test is whether its totals match the source data and its own Excel download.</p>
+<h2>Trade-offs</h2>
+<ul>
+<li><strong>Pincode detail instead of state averages:</strong> it shows local problems that an average hides. The cost is that a pincode with few loans can show an extreme rate by chance.</li>
+<li><strong>A map instead of a table:</strong> clusters of risk are easy to see, but exact values still need the Excel download.</li>
+</ul>
+<h3>A problem I found</h3>
+<p>The map and its Excel download did not always agree on counts and rates. The likely cause was different filters or grouping behind each one. The lesson is to define a metric once and use it everywhere.</p>
+<h2>Reproducibility</h2>
+<p>The source code and loan data are confidential, so there are no public setup steps.</p>
+<h2>Questions and answers</h2>
+<h3>What does the heatmap show?</h3>
+<p>The share of bad loans by area across India.</p>
+<h3>Who is it for?</h3>
+<p>Risk teams reviewing lending policy, and collections teams deciding where to focus.</p>
+<h3>Does it predict defaults?</h3>
+<p>No. It describes past portfolio performance by location.</p>
+<nav class="cs-more" aria-label="More Ecofy work">
+<h2>More work at Ecofy</h2>
+<ul>
+<li><a href="bank-statement-analysis-platform.html">Bank statement analysis</a></li>
+<li><a href="self-service-reporting-platform.html">Self-service reporting</a></li>
+<li><a href="bounce-prediction-early-warning-signals.html">Bounce prediction and early warning</a></li>
+</ul>
+</nav>
+</main>
+<footer class="cs-foot"><div class="cs-wrap">Written by Om Patel. <a href="../index.html#contact">Get in touch</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Rows from a bank statement on the left, matched to labels such as EMI, cash and bounce on the right" font-family="DM Sans, Segoe UI, Arial, sans-serif">
+<rect width="800" height="400" fill="#eef3f6"/>
+<rect x="50" y="40" width="330" height="300" rx="8" fill="#fff" stroke="#c9d5dc"/>
+<text x="72" y="76" font-size="19" fill="#1A2B47" font-weight="600" text-anchor="start">Bank statement PDF</text>
+<text x="72" y="120" font-size="17" fill="#1A2B47" font-weight="400" text-anchor="start">NACH DR LOAN</text>
+<text x="358" y="120" font-size="17" fill="#1A2B47" font-weight="400" text-anchor="end">-8,200</text>
+<path d="M72 135H358" stroke="#e3e9ed"/>
+<text x="72" y="166" font-size="17" fill="#1A2B47" font-weight="400" text-anchor="start">ATM WDL</text>
+<text x="358" y="166" font-size="17" fill="#1A2B47" font-weight="400" text-anchor="end">-5,000</text>
+<path d="M72 181H358" stroke="#e3e9ed"/>
+<text x="72" y="212" font-size="17" fill="#1A2B47" font-weight="400" text-anchor="start">TRF OWN A/C</text>
+<text x="358" y="212" font-size="17" fill="#1A2B47" font-weight="400" text-anchor="end">+20,000</text>
+<path d="M72 227H358" stroke="#e3e9ed"/>
+<text x="72" y="258" font-size="17" fill="#1A2B47" font-weight="400" text-anchor="start">CHQ RETURN</text>
+<text x="358" y="258" font-size="17" fill="#1A2B47" font-weight="400" text-anchor="end">-590</text>
+<path d="M72 273H358" stroke="#e3e9ed"/>
+<text x="72" y="304" font-size="17" fill="#1A2B47" font-weight="400" text-anchor="start">SALARY</text>
+<text x="358" y="304" font-size="17" fill="#1A2B47" font-weight="400" text-anchor="end">+42,000</text>
+<path d="M72 319H358" stroke="#e3e9ed"/>
+<rect x="520" y="40" width="230" height="300" rx="8" fill="#fff" stroke="#c9d5dc"/>
+<text x="542" y="76" font-size="19" fill="#1A2B47" font-weight="600" text-anchor="start">Labelled</text>
+<rect x="542" y="99" width="150" height="31" rx="5" fill="#1A2B47"/>
+<text x="556" y="120" font-size="17" fill="#fff" font-weight="600" text-anchor="start">EMI</text>
+<rect x="542" y="145" width="150" height="31" rx="5" fill="#1E7F74"/>
+<text x="556" y="166" font-size="17" fill="#fff" font-weight="600" text-anchor="start">Cash</text>
+<rect x="542" y="191" width="150" height="31" rx="5" fill="#6a5590"/>
+<text x="556" y="212" font-size="17" fill="#fff" font-weight="600" text-anchor="start">Self-transfer</text>
+<rect x="542" y="237" width="150" height="31" rx="5" fill="#b3402e"/>
+<text x="556" y="258" font-size="17" fill="#fff" font-weight="600" text-anchor="start">Bounce</text>
+<rect x="542" y="283" width="150" height="31" rx="5" fill="#3c6e47"/>
+<text x="556" y="304" font-size="17" fill="#fff" font-weight="600" text-anchor="start">Credit</text>
+<path d="M395 190H497" stroke="#1A2B47" stroke-width="2.5"/><path d="M506 190l-11 -6v12z" fill="#1A2B47"/>
+<text x="450" y="172" font-size="15" fill="#1A2B47" font-weight="400" text-anchor="middle">fixed rules</text>
+<text x="400" y="378" font-size="15" fill="#52606d" font-weight="400" text-anchor="middle">Illustration with made-up data</text>
+</svg>

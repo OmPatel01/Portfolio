@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Four quarterly snapshots. Each uses history before the snapshot date and looks at bounces in the following three months" font-family="DM Sans, Segoe UI, Arial, sans-serif">
+<rect width="800" height="400" fill="#eef3f6"/>
+<text x="50" y="52" font-size="19" fill="#1A2B47" font-weight="600" text-anchor="start">Four quarterly snapshots</text>
+<text x="50" y="106" font-size="17" fill="#1A2B47" font-weight="600" text-anchor="start">Q1</text>
+<path d="M95 100H185" stroke="#1E9082" stroke-width="12"/>
+<rect x="191" y="87" width="150" height="26" rx="4" fill="#f3d9d3" stroke="#b3402e"/>
+<text x="266" y="106" font-size="15" fill="#7d2718" font-weight="400" text-anchor="middle">next 3 months</text>
+<circle cx="188" cy="100" r="9" fill="#1A2B47"/>
+<text x="50" y="162" font-size="17" fill="#1A2B47" font-weight="600" text-anchor="start">Q2</text>
+<path d="M95 156H295" stroke="#1E9082" stroke-width="12"/>
+<rect x="301" y="143" width="150" height="26" rx="4" fill="#f3d9d3" stroke="#b3402e"/>
+<text x="376" y="162" font-size="15" fill="#7d2718" font-weight="400" text-anchor="middle">next 3 months</text>
+<circle cx="298" cy="156" r="9" fill="#1A2B47"/>
+<text x="50" y="218" font-size="17" fill="#1A2B47" font-weight="600" text-anchor="start">Q3</text>
+<path d="M95 212H405" stroke="#1E9082" stroke-width="12"/>
+<rect x="411" y="199" width="150" height="26" rx="4" fill="#f3d9d3" stroke="#b3402e"/>
+<text x="486" y="218" font-size="15" fill="#7d2718" font-weight="400" text-anchor="middle">next 3 months</text>
+<circle cx="408" cy="212" r="9" fill="#1A2B47"/>
+<text x="50" y="274" font-size="17" fill="#1A2B47" font-weight="600" text-anchor="start">Q4</text>
+<path d="M95 268H515" stroke="#1E9082" stroke-width="12"/>
+<rect x="521" y="255" width="150" height="26" rx="4" fill="#f3d9d3" stroke="#b3402e"/>
+<text x="596" y="274" font-size="15" fill="#7d2718" font-weight="400" text-anchor="middle">next 3 months</text>
+<circle cx="518" cy="268" r="9" fill="#1A2B47"/>
+<path d="M50 340h26" stroke="#1E9082" stroke-width="12"/>
+<text x="86" y="346" font-size="15" fill="#52606d" font-weight="400" text-anchor="start">known history</text>
+<circle cx="222" cy="340" r="8" fill="#1A2B47"/>
+<text x="238" y="346" font-size="15" fill="#52606d" font-weight="400" text-anchor="start">snapshot date</text>
+<rect x="366" y="329" width="26" height="22" fill="#f3d9d3" stroke="#b3402e"/>
+<text x="402" y="346" font-size="15" fill="#52606d" font-weight="400" text-anchor="start">outcome window</text>
+</svg>

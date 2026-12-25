@@ -1,0 +1,27 @@
+/* Case study pages for work at Ecofy. Colours and fonts match main.css. */
+:root { --navy: #1A2B47; --teal: #26A69A; --teal-dk: #14756b; --text: #2b2f36; --muted: #52606d; --line: #dce3e8; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 400 1.0625rem/1.65 'DM Sans', system-ui, sans-serif; color: var(--text); background: #fff; }
+.cs-wrap { max-width: 800px; margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--teal-dk); }
+a:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.cs-top { border-bottom: 1px solid var(--line); }
+.cs-top .cs-wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 1rem; padding-bottom: 1rem; }
+.cs-logo { font: 700 1.3rem 'Fraunces', Georgia, serif; color: var(--navy); text-decoration: none; }
+.cs-logo span { color: var(--teal); }
+h1, h2, h3 { color: var(--navy); line-height: 1.25; text-wrap: balance; }
+h1 { font: 700 clamp(1.9rem, 5vw, 2.7rem)/1.15 'Fraunces', Georgia, serif; margin: 3rem 0 1rem; }
+h2 { font: 700 1.55rem/1.25 'Fraunces', Georgia, serif; margin: 2.75rem 0 .8rem; }
+h3 { font-size: 1.1rem; font-weight: 600; margin: 1.5rem 0 .35rem; }
+.cs-lead { font-size: 1.2rem; color: var(--muted); }
+.cs-figure { display: block; width: 100%; height: auto; margin: 2rem 0; border-radius: 10px; }
+main ul, main ol { padding-left: 1.4rem; margin: .5rem 0 1rem; }
+main li { margin-bottom: .55rem; }
+main p { margin-bottom: .9rem; }
+.table-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; font: 700 1.55rem/1.25 'Fraunces', Georgia, serif; color: var(--navy); padding-bottom: .6rem; }
+th, td { text-align: left; vertical-align: top; padding: .65rem .9rem .65rem 0; border-bottom: 1px solid var(--line); }
+th { color: var(--navy); font-weight: 600; }
+.cs-snapshot th { width: 8.5rem; }
+.cs-foot { margin-top: 4rem; border-top: 1px solid var(--line); padding: 1.5rem 0; color: var(--muted); }

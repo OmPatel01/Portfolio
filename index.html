@@ -94,6 +94,7 @@
       <a href="#" class="logo">Om Patel<span>.</span></a>
 
       <nav class="main-nav" id="main-nav">
+        <a href="#work">Work</a>
         <a href="#about">About</a>
         <a href="#timeline">Experience</a>
         <a href="#skills">Skills</a>
@@ -136,7 +137,7 @@
       </div>
 
       <div class="hero-ctas">
-        <a href="#projects" class="btn-teal"><i class="fas fa-layer-group"></i> View My Work</a>
+        <a href="#work" class="btn-teal"><i class="fas fa-layer-group"></i> View My Work</a>
         <a href="#contact" class="btn-link">Let's connect <i class="fas fa-arrow-right" style="font-size:.75rem"></i></a>
       </div>
     </div>
@@ -169,6 +170,48 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- ══════════ WORK AT ECOFY ══════════ -->
+<section class="work-sec" id="work">
+  <div class="container">
+    <h2 class="section-title">Work at Ecofy</h2>
+    <p class="section-sub">Internal lending tools and credit risk work at a green lending NBFC. The code and data belong to Ecofy, so these pages explain the design and my part in it.</p>
+    <div class="work-grid">
+      <a class="work-card" href="pages/bank-statement-analysis-platform.html">
+        <img src="assets/images/work/bank-statement-analysis.svg" width="800" height="400" alt="Bank statement rows matched to labels such as EMI, cash, self-transfer and bounce" loading="lazy">
+        <div class="work-body">
+          <h3>Bank statement analysis for loan underwriting</h3>
+          <p>Reads bank statement PDFs, checks the extracted data, categorises transactions and gives credit teams a customer-level view.</p>
+          <p class="work-role"><strong>My part:</strong> Built end to end; now in validation</p>
+        </div>
+      </a>
+      <a class="work-card" href="pages/self-service-reporting-platform.html">
+        <img src="assets/images/work/self-service-reporting.svg" width="800" height="400" alt="A business user picks a report, FastAPI runs it against PostgreSQL and S3 data, and a cache holds repeated reports" loading="lazy">
+        <div class="work-body">
+          <h3>Self-service reporting platform</h3>
+          <p>Lets business teams run their own reports through a FastAPI and PostgreSQL backend.</p>
+          <p class="work-role"><strong>My part:</strong> Major contributor</p>
+        </div>
+      </a>
+      <a class="work-card" href="pages/pincode-bad-rate-heatmap.html">
+        <img src="assets/images/work/pincode-bad-rate-heatmap.svg" width="800" height="400" alt="Coloured grids that get finer from state to district to pincode, green for low bad rates and red for high" loading="lazy">
+        <div class="work-body">
+          <h3>India pincode bad-rate heatmap</h3>
+          <p>Shows where loans go bad across India, from state level towards individual pincodes.</p>
+          <p class="work-role"><strong>My part:</strong> Built by me</p>
+        </div>
+      </a>
+      <a class="work-card" href="pages/bounce-prediction-early-warning-signals.html">
+        <img src="assets/images/work/bounce-prediction-snapshots.svg" width="800" height="400" alt="Four quarterly snapshots, each using history before the snapshot date and looking at bounces in the following three months" loading="lazy">
+        <div class="work-body">
+          <h3>Bounce prediction and early warning signals</h3>
+          <p>Snapshot data and features for a team bounce model, plus credit bureau signals that flag weakening borrowers.</p>
+          <p class="work-role"><strong>My part:</strong> Data, WOE binning, features and signal analysis</p>
+        </div>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -275,16 +318,16 @@
           <div class="rail-detail active ecofy-glow" data-detail="0">
             <div class="tl-period">May 2026 – Present</div>
             <div class="tl-title">Risk Analytics Executive</div>
-            <div class="tl-org">Ecofy · Ahmedabad (Onsite)</div>
+            <div class="tl-org">Ecofy · Mumbai (joined in Ahmedabad)</div>
             <div class="tl-desc">
               Working in risk and lending analytics at a green lending NBFC focused on EV and solar finance.
             </div>
 
             <div class="step-detail">
               <ul>
-                <li><i class="fas fa-check-circle"></i> Current-to-Bounce (C2B) credit-risk modelling</li>
-                <li><i class="fas fa-check-circle"></i> Built an internal data platform using SQL, Python &amp; APIs</li>
-                <li><i class="fas fa-check-circle"></i> Risk analytics across lending and loan portfolio data</li>
+                <li><i class="fas fa-check-circle"></i> Building an internal platform that turns bank statement PDFs into categorised transactions for loan underwriting</li>
+                <li><i class="fas fa-check-circle"></i> Developed backend features and reports for a self-service reporting platform with FastAPI and PostgreSQL</li>
+                <li><i class="fas fa-check-circle"></i> Prepared data, WOE bins and features for a team model that predicts loan bounces</li>
               </ul>
             </div>
           </div>

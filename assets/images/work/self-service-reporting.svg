@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="A business user picks a report, FastAPI runs it against PostgreSQL and S3 data, and a cache holds repeated reports" font-family="DM Sans, Segoe UI, Arial, sans-serif">
+<rect width="800" height="400" fill="#eef3f6"/>
+<rect x="40" y="70" width="200" height="100" rx="8" fill="#fff" stroke="#c9d5dc"/>
+<text x="140" y="115" font-size="20" fill="#1A2B47" font-weight="600" text-anchor="middle">Business user</text>
+<text x="140" y="143" font-size="16" fill="#52606d" font-weight="400" text-anchor="middle">picks a report</text>
+<rect x="300" y="70" width="200" height="100" rx="8" fill="#fff" stroke="#c9d5dc"/>
+<text x="400" y="115" font-size="20" fill="#1A2B47" font-weight="600" text-anchor="middle">FastAPI</text>
+<text x="400" y="143" font-size="16" fill="#52606d" font-weight="400" text-anchor="middle">sets parameters</text>
+<rect x="560" y="70" width="200" height="100" rx="8" fill="#fff" stroke="#c9d5dc"/>
+<text x="660" y="115" font-size="20" fill="#1A2B47" font-weight="600" text-anchor="middle">PostgreSQL, S3</text>
+<text x="660" y="143" font-size="16" fill="#52606d" font-weight="400" text-anchor="middle">holds the data</text>
+<path d="M244 120H289" stroke="#1A2B47" stroke-width="2.5"/><path d="M298 120l-11 -6v12z" fill="#1A2B47"/>
+<path d="M504 120H549" stroke="#1A2B47" stroke-width="2.5"/><path d="M558 120l-11 -6v12z" fill="#1A2B47"/>
+<rect x="300" y="240" width="200" height="90" rx="8" fill="#1A2B47" stroke="#1A2B47"/>
+<text x="400" y="280" font-size="20" fill="#fff" font-weight="600" text-anchor="middle">Cache</text>
+<text x="400" y="306" font-size="16" fill="#fff" font-weight="400" text-anchor="middle">repeated reports</text>
+<path d="M400 170V238" stroke="#1A2B47" stroke-width="2.5" stroke-dasharray="6 5"/>
+</svg>

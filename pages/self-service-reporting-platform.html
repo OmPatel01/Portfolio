@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Self-Service Reporting Platform with FastAPI | Om Patel</title>
+<meta name="description" content="Om Patel&#x27;s backend work on an internal self-service reporting platform at Ecofy, built with FastAPI, PostgreSQL and AWS S3.">
+<meta name="author" content="Om Patel">
+<link rel="canonical" href="https://ompatel01.github.io/Portfolio/pages/self-service-reporting-platform.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Self-Service Reporting Platform with FastAPI and PostgreSQL">
+<meta property="og:description" content="Om Patel&#x27;s backend work on an internal self-service reporting platform at Ecofy, built with FastAPI, PostgreSQL and AWS S3.">
+<meta property="og:url" content="https://ompatel01.github.io/Portfolio/pages/self-service-reporting-platform.html">
+<meta property="og:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Self-Service Reporting Platform with FastAPI and PostgreSQL",
+  "description": "Om Patel's backend work on an internal self-service reporting platform at Ecofy, built with FastAPI, PostgreSQL and AWS S3.",
+  "url": "https://ompatel01.github.io/Portfolio/pages/self-service-reporting-platform.html",
+  "image": "https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Om Patel",
+    "url": "https://ompatel01.github.io/Portfolio/",
+    "jobTitle": "Risk Analytics Executive",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Ecofy"
+    }
+  },
+  "about": [
+    "Self-service reporting",
+    "Backend development",
+    "Parameterised SQL"
+  ]
+}
+</script>
+<link rel="icon" href="../assets/images/om-patel.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/work-case-study.css">
+</head>
+<body>
+<header class="cs-top"><div class="cs-wrap">
+<a href="../index.html" class="cs-logo">Om Patel<span>.</span></a>
+<a href="../index.html#work">All Ecofy work</a>
+</div></header>
+<main class="cs-wrap">
+<h1>Self-Service Reporting Platform with FastAPI and PostgreSQL</h1>
+<p class="cs-lead">An internal platform at Ecofy that lets business teams run recurring reports themselves instead of asking the data team each time.</p>
+<img class="cs-figure" src="../assets/images/work/self-service-reporting.svg" width="800" height="400" alt="A business user picks a report, FastAPI runs it against PostgreSQL and S3 data, and a cache holds repeated reports">
+<div class="table-wrap"><table class="cs-snapshot">
+<caption>Project snapshot</caption>
+<tbody>
+<tr><th scope="row">Role</th><td>Major contributor: backend features, SQL and reports</td></tr>
+<tr><th scope="row">Team</th><td>Deployed with my manager and colleagues</td></tr>
+<tr><th scope="row">Problem</th><td>Repeated report requests took up the data team&rsquo;s time and delayed business teams</td></tr>
+<tr><th scope="row">Approach</th><td>Parameterised SQL reports served through an API, with caching</td></tr>
+<tr><th scope="row">Stack</th><td>Python, FastAPI, PostgreSQL, SQL, AWS S3</td></tr>
+<tr><th scope="row">Results</th><td>No usage or speed figures are published yet</td></tr>
+<tr><th scope="row">Links</th><td>Code and demo are private to Ecofy</td></tr>
+</tbody></table></div>
+<h2>How it works</h2>
+<ol>
+<li><strong>Request:</strong> a business user picks a report and sets its parameters.</li>
+<li><strong>API:</strong> FastAPI receives the request and runs the matching parameterised query.</li>
+<li><strong>Data:</strong> results come from PostgreSQL and S3-based data workflows.</li>
+<li><strong>Cache:</strong> caching avoids repeating work for the same report.</li>
+<li><strong>Delivery:</strong> the user gets the report without raising a data team request.</li>
+</ol>
+<p><strong>Where it can fail:</strong> slow queries, out-of-date cached results, or wrong data in the warehouse.</p>
+<h2>What I did</h2>
+<ul>
+<li>Developed backend features in FastAPI.</li>
+<li>Wrote parameterised SQL queries, and built and maintained a library of business reports.</li>
+<li>Worked on caching and report execution.</li>
+<li>Supported deployment with the team.</li>
+</ul>
+<h2>Evaluation</h2>
+<p>The measures that matter are report run time with and without the cache, and the number of report requests that still reach the data team. Neither is published yet.</p>
+<h2>Trade-offs</h2>
+<ul>
+<li><strong>Parameterised reports instead of open query access:</strong> users can change the inputs while the query logic stays fixed. The cost is that a new question needs a new report.</li>
+<li><strong>Caching instead of running every request:</strong> repeated reports put less load on the database, but a cached result can be slightly old.</li>
+</ul>
+<h3>A report problem I fixed at Ecofy</h3>
+<p>One business report was wrong because of data warehouse issues. I agreed the requirement with the stakeholder and the database owner, then rebuilt the affected columns from the source database.</p>
+<h2>Reproducibility</h2>
+<p>The source code and data are confidential, so there are no public setup steps. My <a href="https://github.com/OmPatel01/nl2sql-agent">NL-to-SQL project</a> is public and also uses FastAPI and PostgreSQL.</p>
+<h2>Questions and answers</h2>
+<h3>What is the platform for?</h3>
+<p>It lets business teams at Ecofy run recurring reports without a data team request.</p>
+<h3>What did Om Patel build?</h3>
+<p>Backend features in FastAPI, parameterised SQL queries, caching work and business reports. Deployment was a team effort.</p>
+<h3>What is it built with?</h3>
+<p>Python, FastAPI, PostgreSQL and AWS S3.</p>
+<nav class="cs-more" aria-label="More Ecofy work">
+<h2>More work at Ecofy</h2>
+<ul>
+<li><a href="bank-statement-analysis-platform.html">Bank statement analysis</a></li>
+<li><a href="pincode-bad-rate-heatmap.html">Pincode bad-rate heatmap</a></li>
+<li><a href="bounce-prediction-early-warning-signals.html">Bounce prediction and early warning</a></li>
+</ul>
+</nav>
+</main>
+<footer class="cs-foot"><div class="cs-wrap">Written by Om Patel. <a href="../index.html#contact">Get in touch</a></div></footer>
+</body>
+</html>

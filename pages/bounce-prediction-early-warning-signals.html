@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bounce Prediction and Early Warning Signals | Om Patel</title>
+<meta name="description" content="Om Patel&#x27;s data preparation, WOE binning, feature engineering and credit bureau signal analysis for two credit risk projects at Ecofy.">
+<meta name="author" content="Om Patel">
+<link rel="canonical" href="https://ompatel01.github.io/Portfolio/pages/bounce-prediction-early-warning-signals.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Loan Bounce Prediction Data and Early Warning Signals">
+<meta property="og:description" content="Om Patel&#x27;s data preparation, WOE binning, feature engineering and credit bureau signal analysis for two credit risk projects at Ecofy.">
+<meta property="og:url" content="https://ompatel01.github.io/Portfolio/pages/bounce-prediction-early-warning-signals.html">
+<meta property="og:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Loan Bounce Prediction Data and Early Warning Signals",
+  "description": "Om Patel's data preparation, WOE binning, feature engineering and credit bureau signal analysis for two credit risk projects at Ecofy.",
+  "url": "https://ompatel01.github.io/Portfolio/pages/bounce-prediction-early-warning-signals.html",
+  "image": "https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Om Patel",
+    "url": "https://ompatel01.github.io/Portfolio/",
+    "jobTitle": "Risk Analytics Executive",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Ecofy"
+    }
+  },
+  "about": [
+    "Credit risk modelling",
+    "Feature engineering",
+    "Weight of Evidence binning",
+    "Early warning systems"
+  ]
+}
+</script>
+<link rel="icon" href="../assets/images/om-patel.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/work-case-study.css">
+</head>
+<body>
+<header class="cs-top"><div class="cs-wrap">
+<a href="../index.html" class="cs-logo">Om Patel<span>.</span></a>
+<a href="../index.html#work">All Ecofy work</a>
+</div></header>
+<main class="cs-wrap">
+<h1>Loan Bounce Prediction Data and Early Warning Signals</h1>
+<p class="cs-lead">Two team projects at Ecofy that aim to spot risky borrowers early. I prepared the data and features for the first, and analysed credit bureau signals for the second.</p>
+<img class="cs-figure" src="../assets/images/work/bounce-prediction-snapshots.svg" width="800" height="400" alt="Four quarterly snapshots, each using history before the snapshot date and looking at bounces in the following three months">
+<div class="table-wrap"><table class="cs-snapshot">
+<caption>Project snapshot</caption>
+<tbody>
+<tr><th scope="row">Role</th><td>Contributor to two team projects</td></tr>
+<tr><th scope="row">Problem</th><td>Borrowers can look healthy until they miss a payment</td></tr>
+<tr><th scope="row">Approach</th><td>Snapshot data, WOE binning and features; credit bureau signals</td></tr>
+<tr><th scope="row">Not my work</th><td>Training, choosing and evaluating the bounce model</td></tr>
+<tr><th scope="row">Results</th><td>No model scores or signal performance are reported here</td></tr>
+<tr><th scope="row">Links</th><td>Code and data are private to Ecofy</td></tr>
+</tbody></table></div>
+<h2>Bounce prediction</h2>
+<p>The team&rsquo;s model estimates which loans that are regular today may bounce in the next three months.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>My part</th><th>Done by the team</th></tr></thead>
+<tbody>
+<tr><td>Extracted and cleaned historical repayment data</td><td>Model training</td></tr>
+<tr><td>Prepared four quarterly snapshots</td><td>Model comparison and selection</td></tr>
+<tr><td>Applied eligibility rules: zero days past due, with NPA and inactive loans excluded</td><td>Evaluation</td></tr>
+<tr><td>Engineered features and did Weight of Evidence (WOE) binning</td><td></td></tr>
+</tbody></table></div>
+<h3>Why the data is built this way</h3>
+<ul>
+<li><strong>Snapshots instead of one table of loan history:</strong> each snapshot fixes what was known on a date, then looks at the next three months. This helps keep future information out of the features.</li>
+<li><strong>Only loans with zero days past due:</strong> the aim is to warn before trouble starts, so loans already behind are left out.</li>
+<li><strong>WOE binning instead of raw values:</strong> it turns each range of a feature into a measure of risk that is easy to read and suits logistic regression. The cost is some lost detail inside each bin.</li>
+</ul>
+<h2>Early warning signals</h2>
+<p>The early warning system looks for signs in credit bureau data that a customer&rsquo;s credit profile is weakening.</p>
+<ul>
+<li><strong>My part:</strong> identified and analysed possible bureau signals, then helped develop and refine the signal with the team.</li>
+<li><strong>Why bureau data:</strong> it can show stress with other lenders before a customer misses a payment here.</li>
+</ul>
+<h2>Limits and reproducibility</h2>
+<p>The data, code and signal definitions are confidential, so this page describes the method only.</p>
+<h2>Questions and answers</h2>
+<h3>Did Om Patel build the bounce prediction model?</h3>
+<p>No. Om prepared the data, did the WOE binning and engineered features. The team trained and evaluated the model.</p>
+<h3>What is a current-to-bounce model?</h3>
+<p>It estimates which loans with no overdue payments may bounce within a set period, here three months.</p>
+<h3>What is an early warning system in lending?</h3>
+<p>A set of signals that flags borrowers whose credit health may be getting worse.</p>
+<nav class="cs-more" aria-label="More Ecofy work">
+<h2>More work at Ecofy</h2>
+<ul>
+<li><a href="bank-statement-analysis-platform.html">Bank statement analysis</a></li>
+<li><a href="self-service-reporting-platform.html">Self-service reporting</a></li>
+<li><a href="pincode-bad-rate-heatmap.html">Pincode bad-rate heatmap</a></li>
+</ul>
+</nav>
+</main>
+<footer class="cs-foot"><div class="cs-wrap">Written by Om Patel. <a href="../index.html#contact">Get in touch</a></div></footer>
+</body>
+</html>
