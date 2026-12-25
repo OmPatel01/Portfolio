@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Self-Service Reporting Platform with FastAPI | Om Patel</title>
+<meta name="description" content="Om Patel's backend work on an internal self-service reporting platform at Ecofy, built with FastAPI, PostgreSQL and AWS S3.">
+<meta name="author" content="Om Patel">
+<link rel="canonical" href="https://ompatel01.github.io/Portfolio/pages/self-service-reporting-platform.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Self-Service Reporting Platform with FastAPI and PostgreSQL">
+<meta property="og:description" content="Om Patel's backend work on an internal self-service reporting platform at Ecofy, built with FastAPI, PostgreSQL and AWS S3.">
+<meta property="og:url" content="https://ompatel01.github.io/Portfolio/pages/self-service-reporting-platform.html">
+<meta property="og:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Self-Service Reporting Platform with FastAPI and PostgreSQL",
+  "description": "Om Patel's backend work on an internal self-service reporting platform at Ecofy, built with FastAPI, PostgreSQL and AWS S3.",
+  "url": "https://ompatel01.github.io/Portfolio/pages/self-service-reporting-platform.html",
+  "image": "https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Om Patel",
+    "url": "https://ompatel01.github.io/Portfolio/",
+    "jobTitle": "Risk Analytics Executive",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Ecofy"
+    }
+  },
+  "about": [
+    "Self-service reporting",
+    "Backend development",
+    "Parameterised SQL"
+  ]
+}
+</script>
+<link rel="icon" href="../assets/images/om-patel.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+<header class="site-header">
+  <a href="../index.html" class="logo">Om Patel</a>
+  <nav class="page-nav" aria-label="Main"><a href="../index.html#work" aria-current="true">Work</a><a href="all_projects.html">Projects</a><a href="../index.html#contact">Contact</a></nav>
+</header>
+<main>
+<header class="case-head">
+<div>
+<h1>Self-Service Reporting Platform with FastAPI and PostgreSQL</h1>
+<p class="lead">An internal platform at Ecofy that lets business teams run recurring reports themselves instead of asking the data team each time.</p>
+<p class="stack">Python, FastAPI, PostgreSQL, SQL, AWS S3</p>
+<p class="links"><a class="btn btn-navy" href="../index.html#work">All Ecofy work</a></p>
+</div>
+<div class="vis"><img src="../assets/images/work/self-service-reporting.svg" width="800" height="400" alt="A report form with report, period and product fields in front of a table of results"></div>
+</header>
+<section class="sec">
+<h2>Project snapshot</h2>
+<div class="sec-body"><div class="table-wrap"><table>
+<tbody>
+<tr><th scope="row">Problem</th><td>Repeated report requests took up the data team’s time and delayed business teams</td></tr>
+<tr><th scope="row">What I worked on</th><td>Backend features, SQL queries, caching and business reports</td></tr>
+<tr><th scope="row">Approach</th><td>Parameterised SQL reports served through an API, with caching</td></tr>
+<tr><th scope="row">Stack</th><td>Python, FastAPI, PostgreSQL, SQL, AWS S3</td></tr>
+</tbody>
+</table></div></div>
+</section>
+<section class="sec">
+<h2>How it works</h2>
+<div class="sec-body">
+<ol>
+<li><strong>Request:</strong> a business user picks a report and sets its parameters.</li>
+<li><strong>API:</strong> FastAPI receives the request and runs the matching parameterised query.</li>
+<li><strong>Data:</strong> results come from PostgreSQL and S3-based data workflows.</li>
+<li><strong>Cache:</strong> caching avoids repeating work for the same report.</li>
+<li><strong>Delivery:</strong> the user gets the report without raising a data team request.</li>
+</ol>
+</div>
+</section>
+<section class="sec">
+<h2>A report problem I fixed at Ecofy</h2>
+<div class="sec-body">
+<p>One business report was wrong because of data warehouse issues. I agreed the requirement with the stakeholder and the database owner, then rebuilt the affected columns from the source database.</p>
+</div>
+</section>
+<section class="sec">
+<h2>Questions and answers</h2>
+<div class="sec-body">
+<div class="qa">
+<div><h3>What is the platform for?</h3>
+<p>It lets business teams at Ecofy run recurring reports without a data team request.</p></div>
+<div><h3>What is it built with?</h3>
+<p>Python, FastAPI, PostgreSQL and AWS S3.</p></div>
+</div>
+</div>
+</section>
+<section class="sec">
+<h2>More work at Ecofy</h2>
+<div class="sec-body more"><a href="bank-statement-analysis-platform.html">Bank statement analysis</a><a href="pincode-bad-rate-heatmap.html">India loan risk heatmap</a><a href="c2b-data-preparation-feature-engineering.html">C2B data preparation and feature engineering</a></div>
+</section>
+</main>
+<footer class="site-footer">
+  <p>© Om Patel</p>
+  <nav aria-label="Contact links"><a href="https://github.com/OmPatel01" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:ompatel2587@gmail.com">Email</a></nav>
+</footer>
+</body>
+</html>

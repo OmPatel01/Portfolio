@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bank Statement Analysis for Lending | Om Patel</title>
+<meta name="description" content="How Om Patel built an internal Python platform that extracts, checks and categorises bank statement transactions for loan underwriting.">
+<meta name="author" content="Om Patel">
+<link rel="canonical" href="https://ompatel01.github.io/Portfolio/pages/bank-statement-analysis-platform.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bank Statement Analysis Platform for Loan Underwriting">
+<meta property="og:description" content="How Om Patel built an internal Python platform that extracts, checks and categorises bank statement transactions for loan underwriting.">
+<meta property="og:url" content="https://ompatel01.github.io/Portfolio/pages/bank-statement-analysis-platform.html">
+<meta property="og:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Bank Statement Analysis Platform for Loan Underwriting",
+  "description": "How Om Patel built an internal Python platform that extracts, checks and categorises bank statement transactions for loan underwriting.",
+  "url": "https://ompatel01.github.io/Portfolio/pages/bank-statement-analysis-platform.html",
+  "image": "https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Om Patel",
+    "url": "https://ompatel01.github.io/Portfolio/",
+    "jobTitle": "Risk Analytics Executive",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Ecofy"
+    }
+  },
+  "about": [
+    "Bank statement analysis",
+    "Loan underwriting",
+    "PDF data extraction"
+  ]
+}
+</script>
+<link rel="icon" href="../assets/images/om-patel.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+<header class="site-header">
+  <a href="../index.html" class="logo">Om Patel</a>
+  <nav class="page-nav" aria-label="Main"><a href="../index.html#work" aria-current="true">Work</a><a href="all_projects.html">Projects</a><a href="../index.html#contact">Contact</a></nav>
+</header>
+<main>
+<header class="case-head">
+<div>
+<h1>Bank Statement Analysis Platform for Loan Underwriting</h1>
+<p class="lead">An internal platform at Ecofy that turns bank statement PDFs into checked, categorised transaction data for loan underwriting.</p>
+<p class="stack">Python, PyMuPDF</p>
+<p class="links"><a class="btn btn-navy" href="../index.html#work">All Ecofy work</a></p>
+</div>
+<div class="vis"><img src="../assets/images/work/bank-statement-analysis.svg" width="800" height="400" alt="Bank statement rows, each tagged with a category such as EMI, cash, self-transfer or bounce"></div>
+</header>
+<section class="sec">
+<h2>Project snapshot</h2>
+<div class="sec-body"><div class="table-wrap"><table>
+<tbody>
+<tr><th scope="row">Problem</th><td>Credit teams read statements by hand or pay an outside service</td></tr>
+<tr><th scope="row">What I worked on</th><td>PDF extraction, validation, transaction categorisation and the customer dashboard</td></tr>
+<tr><th scope="row">Approach</th><td>Fixed rules for extraction and categorisation</td></tr>
+<tr><th scope="row">Stack</th><td>Python, PyMuPDF</td></tr>
+<tr><th scope="row">Coverage</th><td>Multiple major Indian banks and an account aggregator</td></tr>
+<tr><th scope="row">Status</th><td>In validation and under active development</td></tr>
+</tbody>
+</table></div></div>
+</section>
+<section class="sec">
+<h2>How it works</h2>
+<div class="sec-body">
+<ol>
+<li><strong>Intake:</strong> accepts one or more PDFs, including password-protected files.</li>
+<li><strong>File check:</strong> separates digital statements from scanned ones.</li>
+<li><strong>Format detection:</strong> identifies the bank and picks the matching extraction rules.</li>
+<li><strong>Extraction:</strong> pulls the transactions out with PyMuPDF.</li>
+<li><strong>Validation:</strong> runs data quality checks on the extracted rows.</li>
+<li><strong>Consolidation:</strong> joins several PDFs for one account, and several accounts for one customer.</li>
+<li><strong>Categorisation:</strong> labels EMI, cash, self-transfer and bounce transactions, and separates credits from debits.</li>
+<li><strong>Output:</strong> end-of-day balance analysis and a searchable customer dashboard.</li>
+</ol>
+</div>
+</section>
+<section class="sec">
+<h2>Questions and answers</h2>
+<div class="sec-body">
+<div class="qa">
+<div><h3>What does the platform do?</h3>
+<p>It extracts, checks and categorises transactions from bank statement PDFs for loan underwriting.</p></div>
+<div><h3>Does it use AI?</h3>
+<p>No. Extraction and categorisation use fixed rules written in Python.</p></div>
+<div><h3>Is it finished?</h3>
+<p>No. It is in validation and still being developed.</p></div>
+</div>
+</div>
+</section>
+<section class="sec">
+<h2>More work at Ecofy</h2>
+<div class="sec-body more"><a href="self-service-reporting-platform.html">Self-service reporting platform</a><a href="pincode-bad-rate-heatmap.html">India loan risk heatmap</a><a href="c2b-data-preparation-feature-engineering.html">C2B data preparation and feature engineering</a></div>
+</section>
+</main>
+<footer class="site-footer">
+  <p>© Om Patel</p>
+  <nav aria-label="Contact links"><a href="https://github.com/OmPatel01" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:ompatel2587@gmail.com">Email</a></nav>
+</footer>
+</body>
+</html>

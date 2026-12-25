@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="DM Sans, Segoe UI, Arial, sans-serif">
+<rect width="800" height="400" fill="#eef3f6"/>
+<rect x="300" y="40" width="450" height="320" rx="10" fill="#fff" stroke="#cbd6dd" stroke-width="1.5"/>
+<text x="410" y="82" font-size="22" fill="#1A2B47" font-weight="600" text-anchor="start">Results</text>
+<rect x="410" y="102" width="312" height="34" rx="4" fill="#1A2B47"/>
+<rect x="424" y="114" width="62" height="10" rx="5" fill="#9fb0c0"/>
+<rect x="530" y="114" width="62" height="10" rx="5" fill="#9fb0c0"/>
+<rect x="636" y="114" width="62" height="10" rx="5" fill="#9fb0c0"/>
+<rect x="424" y="154" width="74" height="12" rx="6" fill="#c3d0d8"/>
+<rect x="530" y="154" width="50" height="12" rx="6" fill="#c3d0d8"/>
+<rect x="636" y="154" width="62" height="12" rx="6" fill="#8ccfc8"/>
+<path d="M410 179L722 179" stroke="#dce3e8" stroke-width="1.5" fill="none"/>
+<rect x="424" y="192" width="58" height="12" rx="6" fill="#c3d0d8"/>
+<rect x="530" y="192" width="64" height="12" rx="6" fill="#c3d0d8"/>
+<rect x="636" y="192" width="48" height="12" rx="6" fill="#8ccfc8"/>
+<path d="M410 217L722 217" stroke="#dce3e8" stroke-width="1.5" fill="none"/>
+<rect x="424" y="230" width="80" height="12" rx="6" fill="#c3d0d8"/>
+<rect x="530" y="230" width="44" height="12" rx="6" fill="#c3d0d8"/>
+<rect x="636" y="230" width="70" height="12" rx="6" fill="#8ccfc8"/>
+<path d="M410 255L722 255" stroke="#dce3e8" stroke-width="1.5" fill="none"/>
+<rect x="424" y="268" width="66" height="12" rx="6" fill="#c3d0d8"/>
+<rect x="530" y="268" width="70" height="12" rx="6" fill="#c3d0d8"/>
+<rect x="636" y="268" width="40" height="12" rx="6" fill="#8ccfc8"/>
+<path d="M410 293L722 293" stroke="#dce3e8" stroke-width="1.5" fill="none"/>
+<rect x="424" y="306" width="50" height="12" rx="6" fill="#c3d0d8"/>
+<rect x="530" y="306" width="58" height="12" rx="6" fill="#c3d0d8"/>
+<rect x="636" y="306" width="66" height="12" rx="6" fill="#8ccfc8"/>
+<path d="M410 331L722 331" stroke="#dce3e8" stroke-width="1.5" fill="none"/>
+<rect x="50" y="70" width="320" height="270" rx="10" fill="#fff" stroke="#1A2B47" stroke-width="2"/>
+<text x="78" y="110" font-size="22" fill="#1A2B47" font-weight="600" text-anchor="start">Run a report</text>
+<text x="78" y="154" font-size="19" fill="#52606d" font-weight="400" text-anchor="start">Report</text>
+<rect x="166" y="130" width="176" height="36" rx="5" fill="#fff" stroke="#9fb0c0" stroke-width="1.5"/>
+<path d="M318 144l7 8 7-8" stroke="#1A2B47" stroke-width="2.5" fill="none"/>
+<rect x="180" y="143" width="104" height="10" rx="5" fill="#c3d0d8"/>
+<text x="78" y="202" font-size="19" fill="#52606d" font-weight="400" text-anchor="start">Period</text>
+<rect x="166" y="178" width="176" height="36" rx="5" fill="#fff" stroke="#9fb0c0" stroke-width="1.5"/>
+<path d="M318 192l7 8 7-8" stroke="#1A2B47" stroke-width="2.5" fill="none"/>
+<rect x="180" y="191" width="76" height="10" rx="5" fill="#c3d0d8"/>
+<text x="78" y="250" font-size="19" fill="#52606d" font-weight="400" text-anchor="start">Product</text>
+<rect x="166" y="226" width="176" height="36" rx="5" fill="#fff" stroke="#9fb0c0" stroke-width="1.5"/>
+<path d="M318 240l7 8 7-8" stroke="#1A2B47" stroke-width="2.5" fill="none"/>
+<rect x="180" y="239" width="90" height="10" rx="5" fill="#c3d0d8"/>
+<rect x="78" y="282" width="264" height="40" rx="6" fill="#14756b"/>
+<text x="210" y="308" font-size="20" fill="#fff" font-weight="600" text-anchor="middle">Run</text>
+</svg>

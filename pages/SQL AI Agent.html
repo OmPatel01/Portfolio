@@ -4,228 +4,126 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI-Powered NL-to-SQL System — Om Patel</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/project-detail.css">
-    <link rel="stylesheet" href="../assets/css/mobile-responsive.css">
-    <style>
-        .tldr-box {
-            background: linear-gradient(135deg, rgba(26,43,71,0.06), rgba(38,166,154,0.08));
-            border-left: 4px solid #26A69A;
-            border-radius: 8px;
-            padding: 1.2rem 1.5rem;
-            margin: 1.5rem 0 2rem;
-        }
-        .tldr-box h3 { font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: #26A69A; margin-bottom: 0.5rem; }
-        .tldr-box p { margin: 0; font-size: 0.97rem; color: #333; line-height: 1.65; }
-
-        .metrics-row { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
-        .metric-chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 7px 14px;
-            background: #fff;
-            border: 1.5px solid rgba(38,166,154,0.35);
-            border-radius: 6px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: #1A2B47;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-        .metric-chip i { color: #26A69A; font-size: 0.8rem; }
-
-        .arch-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 1rem 0 1.5rem;
-            font-size: 0.9rem;
-        }
-        .arch-table th {
-            background: #1A2B47;
-            color: #fff;
-            padding: 9px 14px;
-            text-align: left;
-            font-size: 0.8rem;
-            letter-spacing: 0.5px;
-        }
-        .arch-table td {
-            padding: 8px 14px;
-            border-bottom: 1px solid #e0e5ec;
-            vertical-align: top;
-        }
-        .arch-table tr:last-child td { border-bottom: none; }
-        .arch-table tr:nth-child(even) td { background: #f8f9fa; }
-        .arch-table code {
-            background: #eef1fe;
-            color: #3a57e8;
-            font-size: 0.78rem;
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-family: 'SF Mono', 'Fira Code', monospace;
-        }
-
-        .pipeline-row {
-            display: flex;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 0.35rem;
-            margin: 1.25rem 0 1.75rem;
-        }
-        .pipeline-step {
-            background: rgba(38,166,154,0.10);
-            color: #1A2B47;
-            font-family: 'Montserrat', sans-serif;
-            font-size: 0.72rem;
-            font-weight: 700;
-            padding: 0.45rem 0.9rem;
-            border-radius: 6px;
-            border: 1.5px solid rgba(38,166,154,0.30);
-            white-space: nowrap;
-        }
-        .pipeline-arrow { color: #9ca3af; font-size: 1rem; font-weight: 700; }
-
-        .warning-chips {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            margin: 0.75rem 0 1.25rem;
-        }
-        .warning-chip {
-            background: rgba(243,156,18,0.1);
-            border: 1px solid rgba(243,156,18,0.4);
-            color: #7a4f00;
-            font-size: 0.72rem;
-            font-weight: 700;
-            font-family: 'Montserrat', sans-serif;
-            padding: 0.3rem 0.75rem;
-            border-radius: 99px;
-        }
-    </style>
+    <meta name="description" content="NL-to-SQL system by Om Patel that turns plain-language questions into validated PostgreSQL queries, using Google Gemini and FastAPI.">
+    <link rel="canonical" href="https://ompatel01.github.io/Portfolio/pages/SQL%20AI%20Agent.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="AI-Powered NL-to-SQL System">
+    <meta property="og:description" content="NL-to-SQL system by Om Patel that turns plain-language questions into validated PostgreSQL queries, using Google Gemini and FastAPI.">
+    <meta property="og:url" content="https://ompatel01.github.io/Portfolio/pages/SQL%20AI%20Agent.html">
+    <meta property="og:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "AI-Powered NL-to-SQL System",
+  "description": "NL-to-SQL system by Om Patel that turns plain-language questions into validated PostgreSQL queries, using Google Gemini and FastAPI.",
+  "url": "https://ompatel01.github.io/Portfolio/pages/SQL%20AI%20Agent.html",
+  "codeRepository": "https://github.com/OmPatel01/nl2sql-agent",
+  "author": {
+    "@type": "Person",
+    "name": "Om Patel",
+    "url": "https://ompatel01.github.io/Portfolio/"
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
 </head>
 <body>
-    <div class="project-detail-container">
-        <div class="project-detail-header">
-            <button class="close-button" aria-label="Close project details">&times;</button>
-            <div class="project-detail-image">
-                <img class="responsive-image" src="../assets/images/project_images/sql_ai_agent.png" alt="AI-Powered NL-to-SQL System thumbnail">
-            </div>
-            <h1 class="project-detail-title">AI-Powered NL-to-SQL System</h1>
-        </div>
+<header class="site-header">
+  <a href="../index.html" class="logo">Om Patel</a>
+  <nav class="page-nav" aria-label="Main"><a href="../index.html#work">Work</a><a href="all_projects.html" aria-current="true">Projects</a><a href="../index.html#contact">Contact</a></nav>
+</header>
+<main>
+<header class="case-head">
+<div>
+<h1>NL-to-SQL system with Google Gemini</h1>
+<p class="lead">LLM-powered backend system converting natural language to executable PostgreSQL queries using schema-aware prompting and a multi-layer validation pipeline. Built with Google Gemini, FastAPI, and asyncpg — includes fuzzy matching, SQL guardrails, cost-optimised on-demand LLM calls, query observability logging, and an interactive Streamlit UI with CSV export and schema exploration.</p>
+<p class="stack">Python, FastAPI, PostgreSQL, Google Gemini, LLM, NLP, Streamlit, asyncpg, Pydantic, Schema-Aware Prompting</p>
+<p class="links"><a href="https://github.com/OmPatel01/nl2sql-agent" class="btn btn-navy" target="_blank" rel="noopener">Code on GitHub</a></p>
+</div>
+<div class="vis"><img src="../assets/images/project_images/nl_to_sql_app.webp" width="1280" height="637" alt="Generated SQL query in the NL to SQL app"></div>
+</header>
+<ul class="facts">
+    <li>3-layer validation pipeline</li>
+    <li>7 modular service layers</li>
+    <li>SELECT-only guardrails</li>
+    <li>Async FastAPI backend</li>
+    <li>Google Gemini 2.5 Flash</li>
+</ul>
+<section class="sec">
+<h2>Project overview</h2>
+<div class="sec-body">
+<p>Most people who need data insights don't know SQL. They either wait for an analyst or go without the answer entirely. This project solves that problem directly. The NL-to-SQL system converts plain English questions into safe, optimised PostgreSQL queries and returns structured results — enabling non-technical users to query live databases without writing a single line of SQL.</p>
 
-        <div class="project-detail-content">
-
-            <!-- TL;DR -->
-            <div class="tldr-box">
-                <h3>TL;DR</h3>
-                <p>LLM-powered backend system converting natural language to executable PostgreSQL queries using schema-aware prompting and a multi-layer validation pipeline. Built with Google Gemini, FastAPI, and asyncpg — includes fuzzy matching, SQL guardrails, cost-optimised on-demand LLM calls, query observability logging, and an interactive Streamlit UI with CSV export and schema exploration.</p>
-            </div>
-
-            <!-- Key Metrics -->
-            <div class="metrics-row">
-                <div class="metric-chip"><i class="fas fa-layer-group"></i> 3-Layer Validation Pipeline</div>
-                <div class="metric-chip"><i class="fas fa-cubes"></i> 7 Modular Service Layers</div>
-                <div class="metric-chip"><i class="fas fa-shield-alt"></i> SELECT-Only Guardrails</div>
-                <div class="metric-chip"><i class="fas fa-bolt"></i> Async FastAPI Backend</div>
-                <div class="metric-chip"><i class="fas fa-brain"></i> Google Gemini 2.5 Flash</div>
-            </div>
-
-            <div class="project-tags">
-                <span class="project-tag">Python</span>
-                <span class="project-tag">FastAPI</span>
-                <span class="project-tag">PostgreSQL</span>
-                <span class="project-tag">Google Gemini</span>
-                <span class="project-tag">LLM</span>
-                <span class="project-tag">NLP</span>
-                <span class="project-tag">Streamlit</span>
-                <span class="project-tag">asyncpg</span>
-                <span class="project-tag">Pydantic</span>
-                <span class="project-tag">Schema-Aware Prompting</span>
-            </div>
-
-            <div class="project-description">
-
-                <h2>Project Overview</h2>
-                <p>Most people who need data insights don't know SQL. They either wait for an analyst or go without the answer entirely. This project solves that problem directly. The <strong>AI-Powered NL-to-SQL System</strong> converts plain English questions into safe, optimised PostgreSQL queries and returns structured results — enabling non-technical users to query live databases without writing a single line of SQL.</p>
-
-                <p>Built with <strong>Google Gemini 2.5 Flash</strong>, <strong>FastAPI</strong>, and <strong>asyncpg</strong>, the system goes far beyond a simple prompt-to-query wrapper. It implements schema-aware context injection, a multi-layer validation pipeline, strict SQL safety guardrails, backend-controlled query execution, cost-optimised LLM usage, and a structured query observability system — patterns you would expect in a production AI backend.</p>
-
-                <h2>System Pipeline</h2>
-                <p>Every query passes through a strict, ordered pipeline. No stage is skipped:</p>
-                <div class="pipeline-row">
-                    <span class="pipeline-step">User Question</span>
-                    <span class="pipeline-arrow">→</span>
-                    <span class="pipeline-step">Ambiguity Check</span>
-                    <span class="pipeline-arrow">→</span>
-                    <span class="pipeline-step">Schema Relevance</span>
-                    <span class="pipeline-arrow">→</span>
-                    <span class="pipeline-step">LLM Classifier</span>
-                    <span class="pipeline-arrow">→</span>
-                    <span class="pipeline-step">SQL Generation</span>
-                    <span class="pipeline-arrow">→</span>
-                    <span class="pipeline-step">Confidence Eval</span>
-                    <span class="pipeline-arrow">→</span>
-                    <span class="pipeline-step">SQL Validation</span>
-                    <span class="pipeline-arrow">→</span>
-                    <span class="pipeline-step">Query Execution</span>
-                    <span class="pipeline-arrow">→</span>
-                    <span class="pipeline-step">Structured Response</span>
-                </div>
-
-                <h2>Key Features & Engineering Decisions</h2>
-
-                <strong>Schema-Aware Prompt Engineering:</strong>
+                <p>Built with Google Gemini 2.5 Flash, FastAPI, and asyncpg, the system does more than pass a prompt to a model. It uses schema-aware context injection, a multi-layer validation pipeline, strict SQL safety guardrails, backend-controlled query execution, cost-optimised LLM usage, and a structured query observability system.</p>
+</div>
+</section>
+<section class="sec">
+<h2>System pipeline</h2>
+<div class="sec-body">
+<p>Every query passes through a strict, ordered pipeline. No stage is skipped:</p>
+                <ol class="pipe">
+                    <li>User question</li>
+                    <li>Ambiguity check</li>
+                    <li>Schema relevance</li>
+                    <li>LLM classifier</li>
+                    <li>SQL generation</li>
+                    <li>Confidence eval</li>
+                    <li>SQL validation</li>
+                    <li>Query execution</li>
+                    <li>Structured response</li>
+                </ol>
+</div>
+</section>
+<section class="sec">
+<h2>Key features and engineering decisions</h2>
+<div class="sec-body">
+<div class="groups">
+<div><h3>Schema-aware prompt engineering</h3>
                 <ul>
                     <li>Live database schema (tables, columns, PKs, FKs) is injected into every Gemini prompt from a fingerprinted, TTL-cached schema store.</li>
                     <li>Prevents hallucinated table and column names — the model cannot generate SQL referencing schema that doesn't exist.</li>
                     <li>Schema is MD5-fingerprinted and cached with a 1-hour TTL — cache refreshes only when the schema actually changes, not on every request.</li>
-                </ul>
-
-                <strong>Multi-Layer Validation Pipeline:</strong>
+                </ul></div>
+<div><h3>Multi-layer validation pipeline</h3>
                 <ul>
-                    <li><strong>Layer 1 — Rule-Based Filter:</strong> Fast-reject via pattern matching for greetings, write-intent keywords, and clearly out-of-scope inputs. No LLM call consumed.</li>
-                    <li><strong>Layer 2 — Fuzzy Schema Relevance:</strong> <code>difflib.SequenceMatcher</code> (similarity threshold 0.75) maps user terms to schema keywords — handles typos like "produts" → "products" without rejection.</li>
-                    <li><strong>Layer 3 — LLM Intent Classifier:</strong> Only queries that pass layers 1 and 2 reach the LLM classifier, dramatically reducing token usage on invalid inputs.</li>
-                </ul>
-
-                <strong>SQL Safety Guardrails:</strong>
+                    <li><strong>Layer 1, Rule-Based Filter:</strong> Fast-reject via pattern matching for greetings, write-intent keywords, and clearly out-of-scope inputs. No LLM call consumed.</li>
+                    <li><strong>Layer 2, Fuzzy Schema Relevance:</strong> <code>difflib.SequenceMatcher</code> (similarity threshold 0.75) maps user terms to schema keywords — handles typos like "produts" → "products" without rejection.</li>
+                    <li><strong>Layer 3, LLM Intent Classifier:</strong> Only queries that pass layers 1 and 2 reach the LLM classifier, which reduces token usage on invalid inputs.</li>
+                </ul></div>
+<div><h3>SQL safety guardrails</h3>
                 <ul>
                     <li>Strict allowlist — only <code>SELECT</code> and <code>WITH … SELECT</code> (CTEs) are permitted. Any other statement pattern is rejected before execution.</li>
                     <li>Blocked keywords: <code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>, <code>DROP</code>, <code>ALTER</code>, <code>TRUNCATE</code>, <code>EXECUTE</code>, <code>GRANT</code>, <code>REVOKE</code>, and stacked statement separators.</li>
                     <li>SQL comment injection via <code>--</code> and <code>/* */</code> explicitly blocked to prevent prompt injection via query strings.</li>
                     <li>Every query executes inside a <code>READ ONLY</code> transaction — a database-level second line of defence even if a statement slips through validation.</li>
-                </ul>
-
-                <strong>Backend-Controlled LIMIT Enforcement:</strong>
+                </ul></div>
+<div><h3>Backend-controlled LIMIT enforcement</h3>
                 <ul>
                     <li>LIMIT is never delegated to the LLM. The query executor injects row caps using a custom paren-depth parser that correctly identifies the outer <code>SELECT</code> of CTEs — not the inner CTE body, which would break the query.</li>
                     <li>Prevents large full-table scans and protects system performance under all query patterns.</li>
-                </ul>
-
-                <strong>Confidence Warning System:</strong>
+                </ul></div>
+<div><h3>Confidence warning system</h3>
                 <ul>
                     <li>Post-generation rule-based evaluator emits structured, machine-readable warnings surfaced in the API response and UI:</li>
                 </ul>
-                <div class="warning-chips">
-                    <span class="warning-chip">MISSING_FILTER</span>
-                    <span class="warning-chip">SELECT_STAR</span>
-                    <span class="warning-chip">AMBIGUOUS_COLUMN</span>
-                    <span class="warning-chip">LARGE_RESULT</span>
-                    <span class="warning-chip">LOW_CONFIDENCE</span>
-                    <span class="warning-chip">STRICT_MATCH</span>
-                    <span class="warning-chip">AMBIGUOUS_QUERY</span>
-                    <span class="warning-chip">OUT_OF_SCOPE</span>
-                </div>
-
-                <strong>Cost Optimisation Strategies:</strong>
+                <p class="warnings"><code>MISSING_FILTER</code> <code>SELECT_STAR</code> <code>AMBIGUOUS_COLUMN</code> <code>LARGE_RESULT</code> <code>LOW_CONFIDENCE</code> <code>STRICT_MATCH</code> <code>AMBIGUOUS_QUERY</code> <code>OUT_OF_SCOPE</code></p></div>
+<div><h3>Cost optimisation strategies</h3>
                 <ul>
-                    <li>On-demand explanation — plain-English SQL explanations are generated only when the user explicitly requests them via a separate <code>/explain</code> endpoint. Zero unnecessary LLM calls during standard query execution.</li>
+                    <li>On-demand explanation — plain-English SQL explanations are generated only when the user explicitly requests them via a separate <code>/explain</code> endpoint. No extra LLM calls during standard query execution.</li>
                     <li>Schema caching with fingerprint-based invalidation eliminates repeated database introspection calls.</li>
                     <li>Two-stage validation (rules first, LLM second) means the majority of invalid inputs never reach a paid API call.</li>
-                </ul>
-
-                <h2>Modular Backend Architecture</h2>
-                <table class="arch-table">
+                </ul></div>
+</div>
+</div>
+</section>
+<section class="sec">
+<h2>Modular backend architecture</h2>
+<div class="sec-body">
+<div class="table-wrap" tabindex="0"><table class="arch-table">
                     <thead>
                         <tr>
                             <th>Service Layer</th>
@@ -270,54 +168,60 @@
                             <td>Schema extraction, 1-hour TTL cache, MD5 fingerprint change detection, manual and auto refresh</td>
                         </tr>
                     </tbody>
-                </table>
-
-                <h2>Technical Implementation</h2>
-
-                <strong>Async API-Driven Backend (FastAPI):</strong>
+                </table></div>
+</div>
+</section>
+<section class="sec">
+<h2>Technical implementation</h2>
+<div class="sec-body">
+<div class="groups">
+<div><h3>Async API-driven backend (FastAPI)</h3>
                 <ul>
                     <li>Full async implementation using FastAPI and asyncpg — handles concurrent query requests without blocking.</li>
                     <li>Clean endpoint design: <code>/query</code>, <code>/explain</code>, <code>/schema</code>, <code>/session/init</code>, <code>/session/history</code> — each with a single clear responsibility.</li>
                     <li>Pydantic v2 schemas enforce strict input validation on all request payloads before any processing begins.</li>
                     <li>CORS middleware configured to allow the standalone Streamlit frontend to call the API without a proxy.</li>
-                </ul>
-
-                <strong>Conversational Context via Session Management:</strong>
+                </ul></div>
+<div><h3>Conversational context via session management</h3>
                 <ul>
                     <li>Each user session maintains isolated credentials and query history scoped by <code>session_id</code>.</li>
                     <li>Last N turns of query history are injected into the SQL generation prompt, enabling natural follow-up questions ("now filter that by genre = Fiction") without restating the full context.</li>
-                </ul>
-
-                <strong>Query Observability & Structured Logging:</strong>
+                </ul></div>
+<div><h3>Query observability and structured logging</h3>
                 <ul>
                     <li>Every query request is logged with full pipeline lifecycle data: user question, generated SQL, warnings, execution result, and error stage on failure.</li>
                     <li>Logs stored in JSONL format (one record per query) including session ID, latency breakdown (LLM time, DB time, total), and status (success / failed / rejected).</li>
                     <li>Logging runs as a non-blocking background task — zero impact on API response latency.</li>
                     <li>Provides the foundation for analytics, performance monitoring, and prompt quality improvement over time.</li>
-                </ul>
-
-                <strong>Interactive Streamlit Frontend:</strong>
+                </ul></div>
+<div><h3>Interactive Streamlit frontend</h3>
                 <ul>
                     <li>Natural language query interface with real-time SQL generation and result display.</li>
                     <li>Schema explorer with progressive disclosure — tables shown first, columns expandable on demand, backed by the cached schema endpoint.</li>
                     <li>CSV export of query results, enabling self-service analytics workflows for non-technical users.</li>
                     <li>Confidence warnings and ambiguity flags surfaced inline in the UI so users understand result caveats without technical explanation.</li>
-                </ul>
-
-                <strong>Dynamic Database Support:</strong>
+                </ul></div>
+<div><h3>Dynamic database support</h3>
                 <ul>
-                    <li><strong>Demo mode</strong> — connects to a pre-seeded PostgreSQL library management database (books, members, borrowings). No credentials required.</li>
-                    <li><strong>Custom mode</strong> — users provide their own PostgreSQL connection string and Gemini API key via <code>POST /session/init</code>. Credentials are stored in-memory only, never persisted. Schema is auto-extracted and all prompts adapt automatically — making the system database-agnostic.</li>
-                </ul>
-
-                <h2>Video Preview</h2>
-                <video width="100%" height="550" frameborder="0" controls>
+                    <li><strong>Demo mode:</strong> connects to a pre-seeded PostgreSQL library management database (books, members, borrowings). No credentials required.</li>
+                    <li><strong>Custom mode:</strong> users provide their own PostgreSQL connection string and Gemini API key via <code>POST /session/init</code>. Credentials are stored in-memory only, never persisted. Schema is auto-extracted and all prompts adapt automatically — making the system database-agnostic.</li>
+                </ul></div>
+</div>
+</div>
+</section>
+<section class="sec">
+<h2>Demo video</h2>
+<div class="sec-body">
+<video controls preload="none" width="1280" height="720" poster="../assets/images/project_images/nl_to_sql_app.webp">
                     <source src="../assets/video/nl to sql.mp4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
-
-                <h2>Key Learnings</h2>
-                <ul>
+</div>
+</section>
+<section class="sec">
+<h2>Key learnings</h2>
+<div class="sec-body">
+<ul>
                     <li><strong>LLMs must be treated as unreliable infrastructure:</strong> 503 errors, model deprecations, and mid-output truncation are normal. Every Gemini call is wrapped with exponential retry, a fallback model, and truncation detection — the pipeline never crashes silently on an LLM failure.</li>
                     <li><strong>Backend owns all system-level constraints:</strong> LIMIT clauses, safety checks, and row caps live in backend code, not the LLM prompt. Delegating system constraints to the model is a reliability anti-pattern that breaks under real usage.</li>
                     <li><strong>Cost is a first-class design concern:</strong> Isolating explanation generation to an on-demand endpoint, using fast rule-based pre-filtering before LLM calls, and caching schema all reduce token usage significantly — and this discipline is what makes LLM systems scalable.</li>
@@ -325,49 +229,26 @@
                     <li><strong>Real users are messy:</strong> Typos, vague phrasing, and partial column names are the norm. The fuzzy matching layer using <code>difflib</code> handles these gracefully, reducing false rejections and making the system usable beyond controlled demos.</li>
                     <li><strong>Modularity pays dividends immediately:</strong> Each service having one responsibility meant adding the confidence warning system, on-demand explain endpoint, and auto-LIMIT prompt rule each required touching exactly one file — not refactoring the entire codebase.</li>
                 </ul>
-
-                <h2>Future Work</h2>
-                <ul>
-                    <li>Add <strong>model drift detection</strong> using query log analytics — track SQL accuracy and warning frequency over time to identify prompt degradation as the underlying LLM is updated.</li>
-                    <li>Implement <strong>fine-tuning on domain-specific NL-SQL pairs</strong> for higher accuracy on specialised schemas (finance, healthcare) where generic prompting struggles with domain terminology.</li>
-                    <li>Evaluate <strong>streaming responses</strong> via FastAPI's <code>StreamingResponse</code> — for large result sets, streaming rows as they are retrieved would significantly improve perceived latency.</li>
+</div>
+</section>
+<section class="sec">
+<h2>Future work</h2>
+<div class="sec-body">
+<ul>
+                    <li>Add model drift detection using query log analytics — track SQL accuracy and warning frequency over time to identify prompt degradation as the underlying LLM is updated.</li>
+                    <li>Implement fine-tuning on domain-specific NL-SQL pairs for higher accuracy on specialised schemas (finance, healthcare) where generic prompting struggles with domain terminology.</li>
+                    <li>Evaluate streaming responses via FastAPI's <code>StreamingResponse</code> — for large result sets, streaming rows as they are retrieved would significantly improve perceived latency.</li>
                 </ul>
-            </div>
-
-            <div class="project-links">
-                <a href="https://github.com/OmPatel01/nl2sql-agent" class="btn btn-secondary" target="_blank">GitHub&nbsp;<i class="fab fa-github"></i></a>
-            </div>
-                  
-            <div class="project-credit" style="margin-top:20px;">
-                <p>
-                    Built by <strong>Om Patel</strong> — ML Engineer & Data Scientist.<br>
-                    Explore more projects on my 
-                    <a href="https://ompatel01.github.io/Portfolio/" target="_blank">Portfolio</a>.
-                </p>
-            </div>
-        </div>
-
-        <div class="project-navigation">
-            <a href="Credit Risk Modelling.html" class="nav-link prev-project">
-                <i class="fas fa-chevron-left"></i>
-                <span>Previous Project</span>
-            </a>
-            <a href="all_projects.html" class="nav-link all-projects">
-                <i class="fas fa-th-large"></i>
-                <span>All Projects</span>
-            </a>
-            <a href="CO₂ Emission Prediction.html" class="nav-link next-project">
-                <span>Next Project</span>
-                <i class="fas fa-chevron-right"></i>
-            </a>
-        </div>
-    </div>
-
-    <script src="../assets/js/project_detail.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof hljs !== 'undefined') { hljs.highlightAll(); }
-        });
-    </script>
+</div>
+</section>
+<nav class="pager" aria-label="More projects">
+    <a href="Credit Risk Modelling.html"><span>Previous</span>Credit risk modelling platform</a>
+    <a href="CO₂ Emission Prediction.html"><span>Next</span>Hourly CO₂ emission prediction for steel manufacturing</a>
+</nav>
+</main>
+<footer class="site-footer">
+  <p>© Om Patel</p>
+  <nav aria-label="Contact links"><a href="https://github.com/OmPatel01" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:ompatel2587@gmail.com">Email</a></nav>
+</footer>
 </body>
 </html>

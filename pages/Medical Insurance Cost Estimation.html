@@ -4,197 +4,140 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Medical Insurance Cost Estimation — Om Patel</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/project-detail.css">
-    <link rel="stylesheet" href="../assets/css/mobile-responsive.css">
-    <style>
-        .tldr-box {
-            background: linear-gradient(135deg, rgba(26,43,71,0.06), rgba(38,166,154,0.08));
-            border-left: 4px solid #26A69A;
-            border-radius: 8px;
-            padding: 1.2rem 1.5rem;
-            margin: 1.5rem 0 2rem;
-        }
-        .tldr-box h3 { font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: #26A69A; margin-bottom: 0.5rem; }
-        .tldr-box p { margin: 0; font-size: 0.97rem; color: #333; line-height: 1.65; }
-        .metrics-row { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
-        .metric-chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 7px 14px;
-            background: #fff;
-            border: 1.5px solid rgba(38,166,154,0.35);
-            border-radius: 6px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: #1A2B47;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-        .metric-chip i { color: #26A69A; font-size: 0.8rem; }
-        .comparison-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 1rem 0 1.5rem;
-            font-size: 0.9rem;
-        }
-        .comparison-table th {
-            background: #1A2B47;
-            color: #fff;
-            padding: 9px 14px;
-            text-align: left;
-            font-size: 0.8rem;
-            letter-spacing: 0.5px;
-        }
-        .comparison-table td {
-            padding: 8px 14px;
-            border-bottom: 1px solid #e0e5ec;
-        }
-        .comparison-table tr:last-child td { border-bottom: none; }
-        .comparison-table tr:nth-child(even) td { background: #f8f9fa; }
-        .winner { color: #26A69A; font-weight: 700; }
-    </style>
+    <meta name="description" content="Medical insurance cost prediction by Om Patel, comparing linear and polynomial regression on 1,338 records.">
+    <link rel="canonical" href="https://ompatel01.github.io/Portfolio/pages/Medical%20Insurance%20Cost%20Estimation.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Medical Insurance Cost Estimation">
+    <meta property="og:description" content="Medical insurance cost prediction by Om Patel, comparing linear and polynomial regression on 1,338 records.">
+    <meta property="og:url" content="https://ompatel01.github.io/Portfolio/pages/Medical%20Insurance%20Cost%20Estimation.html">
+    <meta property="og:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Medical Insurance Cost Estimation",
+  "description": "Medical insurance cost prediction by Om Patel, comparing linear and polynomial regression on 1,338 records.",
+  "url": "https://ompatel01.github.io/Portfolio/pages/Medical%20Insurance%20Cost%20Estimation.html",
+  "codeRepository": "https://github.com/OmPatel01/Machine-Learning-Projects/tree/main/Regression/Predicting%20Medical%20Insurance",
+  "author": {
+    "@type": "Person",
+    "name": "Om Patel",
+    "url": "https://ompatel01.github.io/Portfolio/"
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
 </head>
 <body>
-    <div class="project-detail-container">
-        <div class="project-detail-header">
-            <button class="close-button" aria-label="Close project details">&times;</button>
-            <div class="project-detail-image">
-                <img class="responsive-image" src="../assets/images/project_images/medical_insuarance.jpg" alt="Medical Insurance Cost Estimation thumbnail">
-            </div>
-            <h1 class="project-detail-title">Medical Insurance Cost Estimation</h1>
-        </div>
-        
-        <div class="project-detail-content">
+<header class="site-header">
+  <a href="../index.html" class="logo">Om Patel</a>
+  <nav class="page-nav" aria-label="Main"><a href="../index.html#work">Work</a><a href="all_projects.html" aria-current="true">Projects</a><a href="../index.html#contact">Contact</a></nav>
+</header>
+<main>
+<header class="case-head">
+<div>
+<h1>Medical insurance cost estimation</h1>
+<p class="lead">Polynomial regression (degree 2, R² = 0.83 test) outperforms linear baseline (R² = 0.74 test) on 1,338 insurance records. Smokers pay an average of $32,050 vs $8,434 for non-smokers, 3.8× as much. BMI is the second strongest continuous predictor. Southeast region shows highest average charges at $14,735.</p>
+<p class="stack">Python, Machine Learning, Polynomial Regression, Feature Engineering, Cost Estimation</p>
+<p class="links"><a href="https://github.com/OmPatel01/Machine-Learning-Projects/tree/main/Regression/Predicting%20Medical%20Insurance" class="btn btn-navy" target="_blank" rel="noopener">Code on GitHub</a></p>
+</div>
+<div class="vis"><figure class="chart">
+    <figcaption>Average yearly charges</figcaption>
+    <dl>
+        <div class="key"><dt>Smokers, BMI 30 or more</dt><dd class="b"><span style="width:100%"></span></dd><dd class="n">$41,600</dd></div>
+        <div><dt>Smokers, lower BMI</dt><dd class="b"><span style="width:51.4%"></span></dd><dd class="n">$21,400</dd></div>
+        <div><dt>Non-smokers</dt><dd class="b"><span style="width:20.3%"></span></dd><dd class="n">$8,434</dd></div>
+    </dl>
+</figure></div>
+</header>
+<ul class="facts">
+    <li>R² = 0.83 (test set)</li>
+    <li>1,338 records</li>
+    <li>+12% vs linear baseline</li>
+    <li>Smokers cost 3.8× as much</li>
+</ul>
+<section class="sec">
+<h2>Project overview</h2>
+<div class="sec-body">
+<p>Healthcare costs are a significant concern for individuals and insurance companies alike. This project builds a predictive model for medical insurance charges based on customer demographics and health factors, with direct applicability to both individual financial planning and insurance policy pricing.</p>
 
-            <!-- TL;DR -->
-            <div class="tldr-box">
-                <h3>TL;DR</h3>
-                <p>Polynomial regression (degree 2, R² = 0.81 test) outperforms linear baseline (R² = 0.63 test) on 1,338 insurance records. Smokers pay an average of $23,615 vs $8,434 for non-smokers — 2.8× more. BMI is the second strongest continuous predictor. Southeast region shows highest average charges at $14,735.</p>
-            </div>
-
-            <!-- Key Metrics -->
-            <div class="metrics-row">
-                <div class="metric-chip"><i class="fas fa-chart-line"></i> R² = 0.81 (test set)</div>
-                <div class="metric-chip"><i class="fas fa-database"></i> 1,338 Records</div>
-                <div class="metric-chip"><i class="fas fa-arrow-up"></i> +29% vs Linear Baseline</div>
-                <div class="metric-chip"><i class="fas fa-dollar-sign"></i> Smoking = 2.8× higher cost</div>
-            </div>
-
-            <div class="project-tags">
-                <span class="project-tag">Python</span>
-                <span class="project-tag">Machine Learning</span>
-                <span class="project-tag">Polynomial Regression</span>
-                <span class="project-tag">Feature Engineering</span>
-                <span class="project-tag">Cost Estimation</span>
-            </div>
-                      
-            <div class="project-description">
-                <h2>Project Overview</h2>
-                <p>Healthcare costs are a significant concern for individuals and insurance companies alike. This project builds a <strong>predictive model for medical insurance charges</strong> based on customer demographics and health factors, with direct applicability to both individual financial planning and insurance policy pricing.</p>
-
-                <p>The 1,338-record dataset includes age, BMI, smoking status, region, sex, and number of children as predictors of annual insurance charges. Linear regression was benchmarked first (R² = 0.63), then <strong>polynomial regression (degree 2)</strong> was applied after residual plots confirmed non-linearity in the BMI-charge and age-charge relationships — achieving <strong>R² = 0.81 on the test set</strong>, a 29% relative improvement in explained variance.</p>
-
-                <h2>Model Comparison</h2>
-                <table class="comparison-table">
-                    <tr><th>Model</th><th>Train R²</th><th>Test R²</th><th>RMSE (Test)</th><th>Notes</th></tr>
-                    <tr>
-                        <td>Linear Regression</td>
-                        <td>0.65</td><td>0.63</td><td>$6,012</td>
-                        <td>Underfits — residuals show non-linear pattern</td>
-                    </tr>
-                    <tr>
-                        <td class="winner">Polynomial Regression (deg 2)</td>
-                        <td class="winner">0.84</td><td class="winner">0.81</td><td class="winner">$4,847</td>
-                        <td class="winner">Best fit — captures BMI and age non-linearity</td>
-                    </tr>
-                    <tr>
-                        <td>Polynomial Regression (deg 3)</td>
-                        <td>0.89</td><td>0.76</td><td>$5,312</td>
-                        <td>Overfitting — train/test gap increases</td>
-                    </tr>
-                </table>
-                <p>Degree 2 provided the best generalisation — degree 3 overfit (train R² = 0.89 but test R² fell to 0.76). The 0.03 train/test gap in degree 2 indicates good generalisation without overfitting.</p>
-
-                <h2>Key Insights</h2>
-                <ul>
-                    <li><strong>Smoking</strong> is the dominant predictor: smokers pay an average of <strong>$23,615/year</strong> vs $8,434 for non-smokers — a <strong>2.8× difference</strong> that dwarfs all other factors.</li>
-                    <li><strong>BMI above 30</strong> (obese classification) is associated with a $4,200 average premium increase, and the effect is non-linear — polynomial terms captured an accelerating cost increase at higher BMI values.</li>
-                    <li><strong>Southeast region</strong> has the highest average charges at <strong>$14,735</strong>, compared to $12,346 (Southwest), $13,406 (Northeast), and $12,417 (Northwest) — a 20% regional premium gap worth investigating for pricing strategy.</li>
-                    <li><strong>Age-charge relationship</strong> is non-linear: charges increase more steeply after age 45, which the polynomial model captures — linear regression systematically under-predicted for older customers.</li>
-                    <li><strong>Children count</strong> adds a small but statistically significant cost increment (~$475 per child on average).</li>
+                <p>The 1,338-record dataset includes age, BMI, smoking status, region, sex, and number of children as predictors of annual insurance charges. Linear regression was benchmarked first (R² = 0.74), then polynomial regression (degree 2) was applied after residual plots confirmed non-linearity in the BMI-charge and age-charge relationships — achieving R² = 0.83 on the test set, a 12% relative improvement in explained variance.</p>
+</div>
+</section>
+<section class="sec">
+<h2>Model comparison</h2>
+<div class="sec-body">
+<div class="table-wrap" tabindex="0"><table class="comparison-table">
+                    <tr><th>Model</th><th>Test R²</th></tr>
+                    <tr><td>Linear Regression</td><td>0.74</td></tr>
+                    <tr><td class="winner">Polynomial Regression (deg 2)</td><td class="winner">0.83</td></tr>
+                </table></div>
+</div>
+</section>
+<section class="sec">
+<h2>Key insights</h2>
+<div class="sec-body">
+<ul>
+                    <li><strong>Smoking</strong> is the dominant predictor: smokers pay an average of $32,050/year vs $8,434 for non-smokers — a 3.8× difference that dwarfs all other factors.</li>
+                    <li><strong>BMI of 30 or more</strong> goes with average charges about $4,900 higher. The gap is much larger for smokers: about $41,600 compared with $21,400 for smokers with a lower BMI.</li>
+                    <li><strong>Southeast region</strong> has the highest average charges at $14,735, compared to $12,346 (Southwest), $13,406 (Northeast), and $12,417 (Northwest) — a 20% regional premium gap worth investigating for pricing strategy.</li>
+                    <li><strong>Charges rise with age</strong>, from about $9,200 on average for customers under 30 to $18,500 for those aged 55 and over.</li>
+                    <li><strong>Number of children</strong> has a smaller effect: average charges go from about $12,400 with no children to $15,400 with three.</li>
                 </ul>
-                
-                <h2>Technical Implementation</h2>
-                <strong>Data Preprocessing:</strong>
+</div>
+</section>
+<section class="sec">
+<h2>Technical implementation</h2>
+<div class="sec-body">
+<div class="groups">
+<div><h3>Data preprocessing</h3>
                 <ul>
                     <li>No missing values in the dataset. Checked for outliers using IQR method — kept as they represent real high-cost patients.</li>
                     <li>One-hot encoded: region (4 categories → 3 dummies), sex (binary). Label encoded: smoker (yes/no → 1/0).</li>
-                </ul>
-
-                <strong>Feature Engineering:</strong>
+                </ul></div>
+<div><h3>Feature engineering</h3>
                 <ul>
                     <li>Applied <code>PolynomialFeatures(degree=2, interaction_only=False)</code> from sklearn — generates all polynomial and interaction terms from the original 6 features.</li>
                     <li>Explored the <code>smoker × BMI</code> interaction term — statistically significant: obesity amplifies the smoking premium.</li>
-                </ul>
-
-                <strong>Model Evaluation:</strong>
+                </ul></div>
+<div><h3>Model evaluation</h3>
                 <ul>
-                    <li>80/20 train/test split with random state fixed for reproducibility.</li>
-                    <li>5-fold cross-validation confirmed test R² = 0.81 ± 0.03 (stable across folds).</li>
-                    <li>RMSE of $4,847 on test set — model predictions are within ~$5k of actual charges on average.</li>
+                    <li>75/25 train/test split with random state fixed for reproducibility.</li>
+                </ul></div>
+</div>
+</div>
+</section>
+<section class="sec">
+<h2>Key learnings</h2>
+<div class="sec-body">
+<ul>
+                    <li><strong>Residual plots are essential before choosing model complexity:</strong> the non-random pattern in linear regression residuals (funnel shape with BMI) directly indicated the need for polynomial terms. This is how polynomial regression should always be motivated, not by trial and error.</li>
+                    <li><strong>Overfitting risk is real even with 6 features:</strong> higher polynomial degrees add many features to a 1,338-row dataset. Regularisation (Ridge/Lasso) would be the next step before degree 3.</li>
+                    <li><strong>Interaction terms reveal business insights:</strong> the smoker × BMI interaction showing that obesity compounds the smoking cost increase is not just a statistical artefact; it's actionable for underwriting teams.</li>
                 </ul>
-                
-                <h2>Key Learnings</h2>
-                <ul>
-                    <li><strong>Residual plots are essential before choosing model complexity</strong> — the non-random pattern in linear regression residuals (funnel shape with BMI) directly indicated the need for polynomial terms. This is how polynomial regression should always be motivated, not by trial and error.</li>
-                    <li><strong>Overfitting risk is real even with 6 features</strong> — polynomial degree 3 added 83 features to a 1,338-row dataset, causing train/test gap to increase. Regularisation (Ridge/Lasso) would be the next step before degree 3.</li>
-                    <li><strong>Interaction terms reveal business insights</strong> — the smoker × BMI interaction showing that obesity compounds the smoking cost increase is not just a statistical artefact; it's actionable for underwriting teams.</li>
+</div>
+</section>
+<section class="sec">
+<h2>Future work</h2>
+<div class="sec-body">
+<ul>
+                    <li>Apply Ridge regression to degree-3 polynomial features — regularisation might allow higher-order terms without overfitting, potentially improving the test R².</li>
+                    <li>Evaluate gradient boosting models (XGBoost) as a non-parametric baseline — they may naturally capture the non-linearities without requiring explicit polynomial feature creation.</li>
+                    <li>Add confidence intervals on predictions — for insurance pricing, a point estimate without uncertainty quantification is insufficient for actuarial use.</li>
                 </ul>
-
-                <h2>Future Work</h2>
-                <ul>
-                    <li>Apply <strong>Ridge regression</strong> to degree-3 polynomial features — regularisation might allow higher-order terms without overfitting, potentially improving the test R².</li>
-                    <li>Evaluate <strong>gradient boosting models</strong> (XGBoost) as a non-parametric baseline — they may naturally capture the non-linearities without requiring explicit polynomial feature creation.</li>
-                    <li>Add <strong>confidence intervals</strong> on predictions — for insurance pricing, a point estimate without uncertainty quantification is insufficient for actuarial use.</li>
-                </ul>
-            </div>
-            
-            <div class="project-links">
-                <a href="https://github.com/OmPatel01/Machine-Learning-Projects/tree/main/Regression/Predicting%20Medical%20Insurance" class="btn btn-secondary" target="_blank">GitHub&nbsp;<i class="fab fa-github"></i></a>
-            </div>
-
-            <div class="project-credit" style="margin-top:20px;">
-                <p>
-                    Built by <strong>Om Patel</strong> — ML Engineer & Data Scientist.<br>
-                    Explore more projects on my 
-                    <a href="https://ompatel01.github.io/Portfolio/" target="_blank">Portfolio</a>.
-                </p>
-            </div>
-        </div>
-        
-        <div class="project-navigation">
-            <a href="Image Colorization.html" class="nav-link prev-project">
-                <i class="fas fa-chevron-left"></i>
-                <span>Previous Project</span>
-            </a>
-            <a href="all_projects.html" class="nav-link all-projects">
-                <i class="fas fa-th-large"></i>
-                <span>All Projects</span>
-            </a>
-            <a href="Bank Customer Churn Prediction.html" class="nav-link next-project">
-                <span>Next Project</span>
-                <i class="fas fa-chevron-right"></i>
-            </a>
-        </div>
-    </div>
-    
-    <script src="../assets/js/project_detail.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof hljs !== 'undefined') { hljs.highlightAll(); }
-        });
-    </script>
+</div>
+</section>
+<nav class="pager" aria-label="More projects">
+    <a href="Image Colorization.html"><span>Previous</span>Image colorization using conditional GANs (Pix2Pix)</a>
+    <a href="Bank Customer Churn Prediction.html"><span>Next</span>Bank customer churn prediction</a>
+</nav>
+</main>
+<footer class="site-footer">
+  <p>© Om Patel</p>
+  <nav aria-label="Contact links"><a href="https://github.com/OmPatel01" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:ompatel2587@gmail.com">Email</a></nav>
+</footer>
 </body>
 </html>

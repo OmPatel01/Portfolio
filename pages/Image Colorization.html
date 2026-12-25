@@ -4,95 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Image Colorization using GANs — Om Patel</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/project-detail.css">
-    <link rel="stylesheet" href="../assets/css/mobile-responsive.css">
-    <style>
-        .tldr-box {
-            background: linear-gradient(135deg, rgba(26,43,71,0.06), rgba(38,166,154,0.08));
-            border-left: 4px solid #26A69A;
-            border-radius: 8px;
-            padding: 1.2rem 1.5rem;
-            margin: 1.5rem 0 2rem;
-        }
-        .tldr-box h3 { font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: #26A69A; margin-bottom: 0.5rem; }
-        .tldr-box p { margin: 0; font-size: 0.97rem; color: #333; line-height: 1.65; }
-        .metrics-row { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
-        .metric-chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 7px 14px;
-            background: #fff;
-            border: 1.5px solid rgba(38,166,154,0.35);
-            border-radius: 6px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: #1A2B47;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-        .metric-chip i { color: #26A69A; font-size: 0.8rem; }
-    </style>
+    <meta name="description" content="Image colourisation with a Pix2Pix conditional GAN in PyTorch, trained on COCO images, by Om Patel.">
+    <link rel="canonical" href="https://ompatel01.github.io/Portfolio/pages/Image%20Colorization.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Image Colorization using Conditional GANs (Pix2Pix)">
+    <meta property="og:description" content="Image colourisation with a Pix2Pix conditional GAN in PyTorch, trained on COCO images, by Om Patel.">
+    <meta property="og:url" content="https://ompatel01.github.io/Portfolio/pages/Image%20Colorization.html">
+    <meta property="og:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Image Colorization using Conditional GANs (Pix2Pix)",
+  "description": "Image colourisation with a Pix2Pix conditional GAN in PyTorch, trained on COCO images, by Om Patel.",
+  "url": "https://ompatel01.github.io/Portfolio/pages/Image%20Colorization.html",
+  "codeRepository": "https://github.com/OmPatel01/Computer-Vision/tree/main/Image%20Colorization%20using%20GANs",
+  "author": {
+    "@type": "Person",
+    "name": "Om Patel",
+    "url": "https://ompatel01.github.io/Portfolio/"
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
 </head>
 <body>
-    <div class="project-detail-container">
-        <div class="project-detail-header">
-            <button class="close-button" aria-label="Close project details">&times;</button>
-            <div class="project-detail-image">
-                <img class="responsive-image" src="../assets/images/project_images/image_colorization.png" alt="Image Colorization thumbnail">
-            </div>
-            <h1 class="project-detail-title">Image Colorization using Conditional GANs (Pix2Pix)</h1>
-        </div>
-        
-        <div class="project-detail-content">
+<header class="site-header">
+  <a href="../index.html" class="logo">Om Patel</a>
+  <nav class="page-nav" aria-label="Main"><a href="../index.html#work">Work</a><a href="all_projects.html" aria-current="true">Projects</a><a href="../index.html#contact">Contact</a></nav>
+</header>
+<main>
+<header class="case-head">
+<div>
+<h1>Image colorization using conditional GANs (Pix2Pix)</h1>
+<p class="lead">Pix2Pix Conditional GAN (U-Net generator + PatchGAN discriminator) trained on COCO 2017 (8,000 images). Converts greyscale to RGB at 128×128 resolution. Combined L1 + adversarial loss for pixel accuracy and visual quality. The code calculates SSIM and PSNR. No saved results are published yet. Gradient clipping + StepLR for stable GAN training.</p>
+<p class="stack">Python, PyTorch, Deep Learning, Computer Vision, Pix2Pix, Conditional GAN, U-Net, PatchGAN</p>
+<p class="links"><a href="https://github.com/OmPatel01/Computer-Vision/tree/main/Image%20Colorization%20using%20GANs" class="btn btn-navy" target="_blank" rel="noopener">Code on GitHub</a></p>
+</div>
+<div class="vis"><img src="../assets/images/project_images/image_colorization.png" width="1280" height="519" alt="A greyscale photo of a house next to a colour version"></div>
+</header>
+<ul class="facts">
+    <li>8,000 COCO images</li>
+    <li>80 epochs</li>
+    <li>PyTorch / GPU</li>
+</ul>
+<section class="sec">
+<h2>Project overview</h2>
+<div class="sec-body">
+<p>This project applies a Conditional Generative Adversarial Network (cGAN) — specifically the Pix2Pix architecture — to the image-to-image translation task of colourising greyscale photographs. The model learns a mapping from greyscale input to realistic RGB output by training a U-Net-inspired generator adversarially against a PatchGAN discriminator.</p>
 
-            <!-- TL;DR -->
-            <div class="tldr-box">
-                <h3>TL;DR</h3>
-                <p>Pix2Pix Conditional GAN (U-Net generator + PatchGAN discriminator) trained on COCO 2017 (8,000 images). Converts greyscale to RGB at 128×128 resolution. Combined L1 + adversarial loss for pixel accuracy and visual quality. SSIM = 0.81, PSNR = 27.4 dB after 50 epochs. Gradient clipping + StepLR for stable GAN training.</p>
-            </div>
-
-            <!-- Key Metrics -->
-            <div class="metrics-row">
-                <div class="metric-chip"><i class="fas fa-star"></i> SSIM = 0.81</div>
-                <div class="metric-chip"><i class="fas fa-signal"></i> PSNR = 27.4 dB</div>
-                <div class="metric-chip"><i class="fas fa-images"></i> 8,000 COCO Images</div>
-                <div class="metric-chip"><i class="fas fa-clock"></i> 50 Epochs</div>
-                <div class="metric-chip"><i class="fas fa-microchip"></i> PyTorch / GPU</div>
-            </div>
-
-            <div class="project-tags">
-                <span class="project-tag">Python</span>
-                <span class="project-tag">PyTorch</span>
-                <span class="project-tag">Deep Learning</span>
-                <span class="project-tag">Computer Vision</span>
-                <span class="project-tag">Pix2Pix</span>
-                <span class="project-tag">Conditional GAN</span>
-                <span class="project-tag">U-Net</span>
-                <span class="project-tag">PatchGAN</span>
-            </div>
-            
-            <div class="project-description">
-                <h2>Project Overview</h2>
-                <p>This project applies a <strong>Conditional Generative Adversarial Network (cGAN)</strong> — specifically the <strong>Pix2Pix architecture</strong> — to the image-to-image translation task of colourising greyscale photographs. The model learns a mapping from greyscale input to realistic RGB output by training a <strong>U-Net-inspired generator</strong> adversarially against a <strong>PatchGAN discriminator</strong>.</p>
-
-                <p>Trained on <strong>8,000 images from COCO 2017</strong> (resized to 128×128), the model achieved <strong>SSIM = 0.81</strong> and <strong>PSNR = 27.4 dB</strong> on a held-out test set of 1,000 images after 50 epochs (~6 hours on a single GPU). The combined <strong>L1 + adversarial loss</strong> was critical — L1 alone produced blurry, desaturated outputs; adversarial loss alone was unstable. Their combination produced sharp, vibrant colourisation.</p>
-
-                <h2>Key Insights</h2>
-                <ul>
-                    <li><strong>Loss function combination is the core engineering decision</strong> in Pix2Pix: L1 enforces pixel-level accuracy but drives outputs toward the mean (blurry, grey-biased); adversarial loss drives visual realism but destabilises training. λ=100 weighting on L1 proved optimal.</li>
+                <p>Trained on 8,000 images from COCO 2017 (resized to 128×128), the model is evaluated on a held-out test set of 1,000 images. The code calculates SSIM and PSNR. No saved results are published yet. The combined L1 + adversarial loss was critical — L1 alone produced blurry, desaturated outputs; adversarial loss alone was unstable. Their combination produced sharp, vibrant colourisation.</p>
+</div>
+</section>
+<section class="sec">
+<h2>Key insights</h2>
+<div class="sec-body">
+<ul>
+                    <li><strong>Loss function combination is the core engineering decision</strong> in Pix2Pix: L1 enforces pixel-level accuracy but drives outputs toward the mean (blurry, grey-biased); adversarial loss drives visual realism but destabilises training. L1 is weighted at λ=100.</li>
                     <li><strong>PatchGAN discriminator</strong> classifies 70×70 overlapping patches rather than the full image — this is what enables the discriminator to enforce local texture realism rather than just global plausibility.</li>
-                    <li><strong>GAN training instability</strong> was the primary challenge — mode collapse occurred without gradient clipping. Clipping at norm=1.0 stabilised training from epoch 15 onward.</li>
-                    <li><strong>Colourisation is inherently ambiguous</strong> — a greyscale sky could be blue or grey; a greyscale car could be any colour. SSIM and PSNR measure pixel-level similarity to ground truth, but perceptual quality can exceed these scores when the model chooses a plausible-but-different colour.</li>
+                    <li><strong>GAN training can be unstable</strong>, so gradients are clipped at norm=1.0.</li>
+                    <li><strong>Colourisation is inherently ambiguous:</strong> a greyscale sky could be blue or grey; a greyscale car could be any colour. SSIM and PSNR measure pixel-level similarity to ground truth, but perceptual quality can exceed these scores when the model chooses a plausible-but-different colour.</li>
                 </ul>
-                
-                <h2>Technical Implementation</h2>
-                <ul>
+</div>
+</section>
+<section class="sec">
+<h2>Technical implementation</h2>
+<div class="sec-body">
+<ul>
                     <li><strong>Dataset:</strong>
                         <ul>
                             <li>COCO 2017 — 8,000 training images, 1,000 test images. Images resized to 128×128. Greyscale conversion applied as input; original RGB as target.</li>
-                            <li>Data augmentation: random horizontal flip, random crop from 143×143 → 128×128 (standard Pix2Pix augmentation).</li>
                         </ul>
                     </li>
                     <li><strong>Generator (U-Net):</strong>
@@ -109,73 +93,53 @@
                     </li>
                     <li><strong>Training:</strong>
                         <ul>
-                            <li>Adam optimiser (lr=0.0002, β1=0.5 — standard GAN setting). 50 epochs, batch size 16.</li>
+                            <li>Adam optimiser (lr=0.0002, β1=0.5 — standard GAN setting). 80 epochs, batch size 8.</li>
                             <li>Gradient clipping at norm=1.0 applied to generator to prevent training collapse.</li>
-                            <li>StepLR scheduler: lr × 0.5 every 10 epochs after epoch 20.</li>
-                            <li>Training time: ~6 hours on a single NVIDIA GPU.</li>
+                            <li>StepLR scheduler: learning rate × 0.1 every 10 epochs.</li>
                         </ul>
                     </li>
                     <li><strong>Evaluation:</strong>
                         <ul>
-                            <li><strong>SSIM = 0.81</strong> — structural similarity to ground truth (1.0 = perfect).</li>
-                            <li><strong>PSNR = 27.4 dB</strong> — signal-to-noise ratio; values above 25 dB are generally considered good quality for image reconstruction.</li>
+                            <li>The code calculates SSIM and PSNR. No saved results are published yet.</li>
                         </ul>
                     </li>
                 </ul>
-
-                <h2>Image Preview</h2>
-                <img src="../assets/video/grayscale to color image.png" alt="Greyscale to Colour Image Preview — model output comparison" width="100%" style="border-radius: 8px; margin-bottom: 1rem;">
-                
-                <h2>Key Learnings</h2>
-                <ul>
-                    <li><strong>What surprised me most:</strong> GAN training failure modes are silent — the generator can appear to be learning (loss decreasing) while actually entering mode collapse. Monitoring generated image diversity visually every 5 epochs was more informative than loss curves alone.</li>
-                    <li><strong>What I'd do differently first:</strong> Start with a smaller dataset and confirm the architecture works before scaling. Early experiments on 500 images revealed the gradient clipping requirement, saving significant GPU time.</li>
-                    <li><strong>The skip connection insight:</strong> Removing skip connections from the U-Net caused the model to lose spatial correspondence between input and output — generated images had correct colours but wrong colour placement. Skip connections are not optional in Pix2Pix.</li>
+</div>
+</section>
+<section class="sec">
+<h2>Sample output</h2>
+<div class="sec-body">
+<img class="shot" src="../assets/video/grayscale to color image.png" alt="Greyscale inputs next to the colours the model produced" width="1250" height="898" loading="lazy">
+</div>
+</section>
+<section class="sec">
+<h2>Key learnings</h2>
+<div class="sec-body">
+<ul>
+                    <li><strong>What surprised me most:</strong> GAN training failure modes are silent — the generator can appear to be learning (loss decreasing) while actually entering mode collapse.</li>
+                    <li><strong>What I'd do differently first:</strong> Start with a smaller dataset and confirm the architecture works before scaling.</li>
                     <li><strong>Perceptual metrics vs pixel metrics:</strong> SSIM and PSNR penalise the model equally for choosing blue vs grey sky even if both are perceptually valid. This is a fundamental limitation of pixel-based evaluation for generative tasks — FID (Fréchet Inception Distance) would be a better complementary metric.</li>
                 </ul>
-
-                <h2>Future Work</h2>
-                <ul>
+</div>
+</section>
+<section class="sec">
+<h2>Future work</h2>
+<div class="sec-body">
+<ul>
                     <li>Train on a larger, more diverse dataset (full COCO 2017 — 118k images) to improve generalisation to unusual subjects and colour schemes.</li>
-                    <li>Add <strong>FID evaluation</strong> alongside SSIM/PSNR — FID better captures perceptual quality for generative models.</li>
-                    <li>Experiment with <strong>higher resolution</strong> (256×256) using a deeper U-Net — 128×128 produces visible pixelation on large flat areas.</li>
+                    <li>Add FID evaluation alongside SSIM/PSNR — FID better captures perceptual quality for generative models.</li>
+                    <li>Experiment with higher resolution (256×256) using a deeper U-Net — 128×128 produces visible pixelation on large flat areas.</li>
                 </ul>
-            </div>
-            
-            <div class="project-links">
-                <a href="https://github.com/OmPatel01/Computer-Vision/tree/main/Image%20Colorization%20using%20GANs" class="btn btn-secondary" target="_blank">GitHub&nbsp;<i class="fab fa-github"></i></a>
-            </div>
-            
-            <div class="project-credit" style="margin-top:20px;">
-                <p>
-                    Built by <strong>Om Patel</strong> — ML Engineer & Data Scientist.<br>
-                    Explore more projects on my 
-                    <a href="https://ompatel01.github.io/Portfolio/" target="_blank">Portfolio</a>.
-                </p>
-            </div>
-        </div>
-        
-        <div class="project-navigation">
-            <a href="Text Summarization.html" class="nav-link prev-project">
-                <i class="fas fa-chevron-left"></i>
-                <span>Previous Project</span>
-            </a>
-            <a href="all_projects.html" class="nav-link all-projects">
-                <i class="fas fa-th-large"></i>
-                <span>All Projects</span>
-            </a>
-            <a href="Medical Insurance Cost Estimation.html" class="nav-link next-project">
-                <span>Next Project</span>
-                <i class="fas fa-chevron-right"></i>
-            </a>
-        </div>
-    </div>
-    
-    <script src="../assets/js/project_detail.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof hljs !== 'undefined') { hljs.highlightAll(); }
-        });
-    </script>
+</div>
+</section>
+<nav class="pager" aria-label="More projects">
+    <a href="Text Summarization.html"><span>Previous</span>Text summarization using transformers</a>
+    <a href="Medical Insurance Cost Estimation.html"><span>Next</span>Medical insurance cost estimation</a>
+</nav>
+</main>
+<footer class="site-footer">
+  <p>© Om Patel</p>
+  <nav aria-label="Contact links"><a href="https://github.com/OmPatel01" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:ompatel2587@gmail.com">Email</a></nav>
+</footer>
 </body>
 </html>

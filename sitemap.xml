@@ -3,14 +3,92 @@
 
   <url>
     <loc>https://ompatel01.github.io/Portfolio/</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://ompatel01.github.io/Portfolio/pages/all_projects.html</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/bank-statement-analysis-platform.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/self-service-reporting-platform.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/pincode-bad-rate-heatmap.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/c2b-data-preparation-feature-engineering.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/Credit%20Risk%20Modelling.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/SQL%20AI%20Agent.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/CO%E2%82%82%20Emission%20Prediction.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/Text%20Summarization.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/Image%20Colorization.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/Medical%20Insurance%20Cost%20Estimation.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/Bank%20Customer%20Churn%20Prediction.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/Bike%20Store%20Analysis%20Power%20BI.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ompatel01.github.io/Portfolio/pages/certificates.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.5</priority>
   </url>
 
 </urlset>

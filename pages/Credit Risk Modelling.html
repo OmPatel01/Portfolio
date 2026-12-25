@@ -4,143 +4,106 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Credit Risk Modelling Platform — Om Patel</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/project-detail.css">
-    <link rel="stylesheet" href="../assets/css/mobile-responsive.css">
-    <style>
-        .tldr-box {
-            background: linear-gradient(135deg, rgba(26,43,71,0.06), rgba(38,166,154,0.08));
-            border-left: 4px solid #26A69A;
-            border-radius: 8px;
-            padding: 1.2rem 1.5rem;
-            margin: 1.5rem 0 2rem;
-        }
-        .tldr-box h3 {
-            font-size: 0.75rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: #26A69A;
-            margin-bottom: 0.5rem;
-        }
-        .tldr-box p {
-            margin: 0;
-            font-size: 0.97rem;
-            color: #333;
-            line-height: 1.65;
-        }
-        .metrics-row {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin: 1.5rem 0;
-        }
-        .metric-chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 7px 14px;
-            background: #fff;
-            border: 1.5px solid rgba(38,166,154,0.35);
-            border-radius: 6px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: #1A2B47;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-        .metric-chip i {
-            color: #26A69A;
-            font-size: 0.8rem;
-        }
-        @media (max-width: 600px) {
-            .metrics-row { flex-direction: column; }
-        }
-    </style>
+    <meta name="description" content="Credit risk platform by Om Patel with a WOE scorecard, an XGBoost challenger, expected loss, Monte Carlo simulation and stress testing.">
+    <link rel="canonical" href="https://ompatel01.github.io/Portfolio/pages/Credit%20Risk%20Modelling.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Credit Risk Modelling Platform">
+    <meta property="og:description" content="Credit risk platform by Om Patel with a WOE scorecard, an XGBoost challenger, expected loss, Monte Carlo simulation and stress testing.">
+    <meta property="og:url" content="https://ompatel01.github.io/Portfolio/pages/Credit%20Risk%20Modelling.html">
+    <meta property="og:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Credit Risk Modelling Platform",
+  "description": "Credit risk platform by Om Patel with a WOE scorecard, an XGBoost challenger, expected loss, Monte Carlo simulation and stress testing.",
+  "url": "https://ompatel01.github.io/Portfolio/pages/Credit%20Risk%20Modelling.html",
+  "codeRepository": "https://github.com/OmPatel01/Credit-Risk-Modelling",
+  "author": {
+    "@type": "Person",
+    "name": "Om Patel",
+    "url": "https://ompatel01.github.io/Portfolio/"
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
 </head>
 <body>
-    <div class="project-detail-container">
-        <div class="project-detail-header">
-            <button class="close-button" aria-label="Close project details">&times;</button>
-            <div class="project-detail-image">
-                <img class="responsive-image" src="../assets/images/project_images/cedit_risk.jpeg" alt="Credit Risk Modelling Platform thumbnail">
-            </div>
-            <h1 class="project-detail-title">Credit Risk Modelling Platform</h1>
-        </div>
-
-        <div class="project-detail-content">
-
-            <!-- TL;DR -->
-            <div class="tldr-box">
-                <h3>TL;DR</h3>
-                <p>End-to-end credit risk system on 30,000 records. Champion/challenger architecture: WOE scorecard vs XGBoost — both tracked via MLflow. Monte Carlo simulation (500k scenarios) for VaR &amp; CVaR. Three-scenario stress testing (Base / Mild / Severe). Fully deployed FastAPI backend + interactive HTML dashboard. IFRS 9 and Basel III methodologies applied.</p>
-            </div>
-
-            <!-- Key Metrics upfront -->
-            <div class="metrics-row">
-                <div class="metric-chip"><i class="fas fa-database"></i> 30,000 Records</div>
-                <div class="metric-chip"><i class="fas fa-chart-line"></i> AUC Tracked via MLflow</div>
-                <div class="metric-chip"><i class="fas fa-dice"></i> 500k Monte Carlo Scenarios</div>
-                <div class="metric-chip"><i class="fas fa-server"></i> Live on Render</div>
-                <div class="metric-chip"><i class="fas fa-shield-alt"></i> IFRS 9 / Basel III</div>
-            </div>
-
-            <div class="project-tags">
-                <span class="project-tag">Python</span>
-                <span class="project-tag">FastAPI</span>
-                <span class="project-tag">Machine Learning</span>
-                <span class="project-tag">XGBoost</span>
-                <span class="project-tag">Logistic Regression</span>
-                <span class="project-tag">scorecardpy</span>
-                <span class="project-tag">Monte Carlo</span>
-                <span class="project-tag">MLflow</span>
-                <span class="project-tag">DVC</span>
-                <span class="project-tag">HTML/CSS/JS</span>
-            </div>
-
-            <div class="project-description">
-
-                <h2>Project Overview</h2>
-                <p>
-                    The <strong>Credit Risk Modelling Platform</strong> is an end-to-end credit risk analytics system built on the
-                    <strong>UCI Taiwan Credit Card Default dataset</strong> (30,000 records). Designed to meet <strong>IFRS 9 Expected Credit Loss (ECL)</strong>
-                    and <strong>Basel III stress-testing</strong> requirements, it implements a
-                    <strong>champion/challenger model architecture</strong> — a <strong>WOE-based Logistic Regression scorecard</strong>
-                    as the champion and an <strong>XGBoost classifier</strong> as the challenger — enabling real-time comparison of
+<header class="site-header">
+  <a href="../index.html" class="logo">Om Patel</a>
+  <nav class="page-nav" aria-label="Main"><a href="../index.html#work">Work</a><a href="all_projects.html" aria-current="true">Projects</a><a href="../index.html#contact">Contact</a></nav>
+</header>
+<main>
+<header class="case-head">
+<div>
+<h1>Credit risk modelling platform</h1>
+<p class="lead">End-to-end credit risk system on 30,000 records. Champion/challenger architecture: WOE scorecard vs XGBoost — both tracked via MLflow. Monte Carlo simulation (500k scenarios) for VaR &amp; CVaR. Three-scenario stress testing (Base / Mild / Severe). Fully deployed FastAPI backend + interactive HTML dashboard. IFRS 9 and Basel III methodologies applied.</p>
+<p class="stack">Python, FastAPI, Machine Learning, XGBoost, Logistic Regression, scorecardpy, Monte Carlo, MLflow, DVC, HTML/CSS/JS</p>
+<p class="links"><a href="https://credit-risk-modelling-two.vercel.app/" class="btn btn-teal" target="_blank" rel="noopener">Open live app</a>
+    <a href="https://github.com/OmPatel01/Credit-Risk-Modelling" class="btn btn-navy" target="_blank" rel="noopener">Code on GitHub</a></p>
+</div>
+<div class="vis"><img src="../assets/images/project_images/credit_risk_app.webp" width="1280" height="720" alt="Credit risk platform dashboard"></div>
+</header>
+<ul class="facts">
+    <li>30,000 records</li>
+    <li>AUC tracked via MLflow</li>
+    <li>500k Monte Carlo scenarios</li>
+    <li>Live on Vercel</li>
+    <li>IFRS 9 / Basel III</li>
+</ul>
+<section class="sec">
+<h2>Project overview</h2>
+<div class="sec-body">
+<p>
+                    The Credit Risk Modelling Platform is an end-to-end credit risk analytics system built on the
+                    UCI Taiwan Credit Card Default dataset (30,000 records). Designed to meet IFRS 9 Expected Credit Loss (ECL)
+                    and Basel III stress-testing requirements, it implements a
+                    champion/challenger model architecture — a WOE-based Logistic Regression scorecard
+                    as the champion and an XGBoost classifier as the challenger — enabling real-time comparison of
                     interpretable and ensemble-based risk signals.
                 </p>
                 <p>
-                    The platform exposes a <strong>FastAPI</strong> backend with a business-friendly input layer (10 plain-language
-                    fields abstracting 21 raw features) and a fully interactive <strong>HTML/CSS/JavaScript</strong> frontend
+                    The platform exposes a FastAPI backend with a business-friendly input layer (10 plain-language
+                    fields abstracting 21 raw features) and a fully interactive HTML/CSS/JavaScript frontend
                     covering prediction, portfolio analytics, Monte Carlo simulation, stress testing, and sensitivity analysis.
-                    Experiment tracking is handled by <strong>MLflow</strong> and the training pipeline is managed via
-                    <strong>DVC</strong> with a <code>params.yaml</code> configuration file.
+                    Experiment tracking is handled by MLflow and the training pipeline is managed via
+                    DVC with a <code>params.yaml</code> configuration file.
                 </p>
-
-                <h2>Problem Statement</h2>
-                <p>
+</div>
+</section>
+<section class="sec">
+<h2>Problem statement</h2>
+<div class="sec-body">
+<p>
                     Financial institutions face significant uncertainty in credit decision-making. Without a structured,
                     data-driven approach, lenders rely on subjective judgment — leading to inconsistent approvals,
                     under-provisioned capital buffers, and regulatory non-compliance. Key challenges include:
                 </p>
                 <ul>
                     <li><strong>No consistent methodology</strong> for evaluating borrower default risk across a portfolio.</li>
-                    <li><strong>Inability to quantify portfolio-level exposure</strong> — lenders cannot see total expected losses
+                    <li><strong>Inability to quantify portfolio-level exposure:</strong> lenders cannot see total expected losses
                         or how losses concentrate in tail scenarios.</li>
-                    <li><strong>Poor stress resilience visibility</strong> — banks cannot answer "what happens to our losses if
+                    <li><strong>Poor stress resilience visibility:</strong> banks cannot answer "what happens to our losses if
                         the economy contracts by 30%?" without manual, one-off analyses.</li>
-                    <li><strong>Regulatory pressure</strong> — IFRS 9 mandates ECL reporting; Basel III requires stress-tested
+                    <li><strong>Regulatory pressure:</strong> IFRS 9 mandates ECL reporting; Basel III requires stress-tested
                         capital adequacy — both are difficult to produce without an automated system.</li>
-                    <li><strong>Model opacity</strong> — black-box models cannot explain a credit decision to a borrower or
+                    <li><strong>Model opacity:</strong> black-box models cannot explain a credit decision to a borrower or
                         regulator, creating legal and reputational risk.</li>
                 </ul>
                 <p>
-                    This platform solves all five problems: it produces consistent, explainable credit scores; quantifies ECL
+                    This platform addresses all five problems: it produces consistent, explainable credit scores; quantifies ECL
                     across the full portfolio; stress-tests losses under adverse scenarios; and maintains a challenger model
                     for ongoing performance benchmarking — all through a single unified system.
                 </p>
-
-                <h2>Key Insights</h2>
-                <ul>
+</div>
+</section>
+<section class="sec">
+<h2>Key insights</h2>
+<div class="sec-body">
+<ul>
                     <li><strong>Champion/Challenger architecture</strong> allows continuous model benchmarking — the scorecard
                         provides regulatory-friendly explainability while XGBoost maximises predictive accuracy.</li>
                     <li><strong>WOE transformation</strong> enforces monotonic risk relationships and produces an interpretable
@@ -151,17 +114,19 @@
                         at Risk (VaR) and Conditional VaR (CVaR) — that deterministic ECL alone cannot capture.</li>
                     <li><strong>Three-scenario stress testing</strong> (Base, Mild +30% PD, Severe +80% PD) lets risk managers
                         evaluate capital adequacy before adverse conditions materialise.</li>
-                    <li><strong>Sensitivity analysis</strong> reveals that LGD has an elasticity of ~2.2× relative to PD,
-                        meaning recovery strategy improvements outperform credit selection tightening dollar-for-dollar.</li>
+                    <li><strong>Sensitivity analysis</strong> shows how expected loss changes when PD or LGD moves. Expected loss is PD × LGD × EAD, so the same percentage change in either has the same effect.</li>
                 </ul>
-
-                <h2>Technical Implementation</h2>
-                <ul>
+</div>
+</section>
+<section class="sec">
+<h2>Technical implementation</h2>
+<div class="sec-body">
+<ul>
                     <li><strong>Model Architecture:</strong>
                         <ul>
                             <li>Scorecard: raw data → feature engineering (15+ derived features) → WOE binning via
-                                <strong>scorecardpy</strong> → Logistic Regression → additive points table → credit score.</li>
-                            <li>Challenger: same engineered features → sklearn <strong>Pipeline</strong> (OrdinalEncoder +
+                                scorecardpy → Logistic Regression → additive points table → credit score.</li>
+                            <li>Challenger: same engineered features → sklearn Pipeline (OrdinalEncoder +
                                 XGBClassifier with <code>scale_pos_weight=3.52</code> for class imbalance) → probability output.</li>
                             <li>Feature selection removed collinear, legally sensitive, and negative-coefficient columns;
                                 manual WOE bin breaks enforced monotonicity for the UTILIZATION feature.</li>
@@ -171,8 +136,8 @@
                         <ul>
                             <li>Reproducible end-to-end pipeline: load → clean → engineer → select → WOE bin → two-pass LR
                                 (first pass surfaces negative coefficients) → final LR + scorecard table → XGBoost with 5-fold CV.</li>
-                            <li>Hyperparameters versioned in <strong>params.yaml</strong>; all runs logged to
-                                <strong>MLflow</strong> including AUC, KS statistic, Gini coefficient, confusion matrix,
+                            <li>Hyperparameters versioned in params.yaml; all runs logged to
+                                MLflow including AUC, KS statistic, Gini coefficient, confusion matrix,
                                 and ROC curve artifacts.</li>
                         </ul>
                     </li>
@@ -188,13 +153,13 @@
                     </li>
                     <li><strong>Risk Analytics Services:</strong>
                         <ul>
-                            <li><strong>ECL service</strong> — computes PD × LGD × EAD per borrower with optional
+                            <li><strong>ECL service:</strong> computes PD × LGD × EAD per borrower with optional
                                 segment-level breakdown; returns individual and portfolio totals.</li>
-                            <li><strong>Monte Carlo service</strong> — vectorised NumPy simulation producing Expected Loss,
+                            <li><strong>Monte Carlo service:</strong> vectorised NumPy simulation producing Expected Loss,
                                 Unexpected Loss, VaR, CVaR, min/max, and a 200-point loss distribution sample for charting.</li>
-                            <li><strong>Stress testing service</strong> — applies PD multipliers and LGD overrides from
+                            <li><strong>Stress testing service:</strong> applies PD multipliers and LGD overrides from
                                 <code>risk_config.py</code>; optionally overlays Monte Carlo on each scenario.</li>
-                            <li><strong>Sensitivity service</strong> — sweeps relative PD shifts and absolute LGD shifts,
+                            <li><strong>Sensitivity service:</strong> sweeps relative PD shifts and absolute LGD shifts,
                                 returning ECL change percentage and elasticity at each point.</li>
                         </ul>
                     </li>
@@ -202,20 +167,26 @@
                         <ul>
                             <li>Six pages: Dashboard, Prediction, Risk Analytics, Simulation, Stress Test, Sensitivity —
                                 all sharing a unified dark-themed design system.</li>
-                            <li>Stress test results rendered via <strong>Chart.js</strong> bar chart; simulation results
+                            <li>Stress test results rendered via Chart.js bar chart; simulation results
                                 display VaR / CVaR metrics in a responsive grid layout.</li>
                         </ul>
                     </li>
                 </ul>
-
-                <h2>Video Preview</h2>
-                <video width="100%" height="550" frameborder="0" controls>
+</div>
+</section>
+<section class="sec">
+<h2>Demo video</h2>
+<div class="sec-body">
+<video controls preload="none" width="1280" height="720" poster="../assets/images/project_images/credit_risk_app.webp">
                     <source src="../assets/video/credit risk.mp4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
-
-                <h2>Key Learnings</h2>
-                <ul>
+</div>
+</section>
+<section class="sec">
+<h2>Key learnings</h2>
+<div class="sec-body">
+<ul>
                     <li><strong>Scorecard development</strong> requires two LR passes — the first surfaces negative
                         coefficients that violate monotonicity; removing them before the second pass is standard
                         industry practice, not optional cleanup.</li>
@@ -233,50 +204,26 @@
                         requirements from the start (ECL methodology, stress scenario definitions, model documentation)
                         is far cheaper than retrofitting compliance later.</li>
                 </ul>
-
-                <h2>Future Work</h2>
-                <ul>
-                    <li>Add a <strong>model card</strong> with fairness metrics and feature importance for regulatory documentation.</li>
-                    <li>Integrate a <strong>real-time data pipeline</strong> (Kafka or Airflow) so the platform ingests live transaction data rather than batch uploads.</li>
-                    <li>Implement <strong>model drift detection</strong> — PSI (Population Stability Index) monitoring on score distributions over time.</li>
+</div>
+</section>
+<section class="sec">
+<h2>Future work</h2>
+<div class="sec-body">
+<ul>
+                    <li>Add a model card with fairness metrics and feature importance for regulatory documentation.</li>
+                    <li>Integrate a real-time data pipeline (Kafka or Airflow) so the platform ingests live transaction data rather than batch uploads.</li>
+                    <li>Implement model drift detection — PSI (Population Stability Index) monitoring on score distributions over time.</li>
                 </ul>
-            </div>
-
-            <div class="project-links">
-                <a href="https://credit-risk-modelling-two.vercel.app/" class="btn btn-primary" target="_blank">View Live&nbsp;<i class="fa-solid fa-up-right-from-square"></i></a>
-                <a href="https://github.com/OmPatel01/Credit-Risk-Modelling" class="btn btn-secondary" target="_blank">GitHub&nbsp;<i class="fab fa-github"></i></a>
-            </div>
-
-            <div class="project-credit" style="margin-top:20px;">
-                <p>
-                    Built by <strong>Om Patel</strong> — ML Engineer & Data Scientist.<br>
-                    Explore more projects on my 
-                    <a href="https://ompatel01.github.io/Portfolio/" target="_blank">Portfolio</a>.
-                </p>
-            </div>
-        </div>
-
-        <div class="project-navigation">
-            <a href="Bike Store Analysis Power BI.html" class="nav-link prev-project">
-                <i class="fas fa-chevron-left"></i>
-                <span>Previous Project</span>
-            </a>
-            <a href="all_projects.html" class="nav-link all-projects">
-                <i class="fas fa-th-large"></i>
-                <span>All Projects</span>
-            </a>
-            <a href="SQL AI Agent.html" class="nav-link next-project">
-                <span>Next Project</span>
-                <i class="fas fa-chevron-right"></i>
-            </a>
-        </div>
-    </div>
-
-    <script src="../assets/js/project_detail.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof hljs !== 'undefined') { hljs.highlightAll(); }
-        });
-    </script>
+</div>
+</section>
+<nav class="pager" aria-label="More projects">
+    <a href="Bike Store Analysis Power BI.html"><span>Previous</span>Bike store sales analysis in Power BI</a>
+    <a href="SQL AI Agent.html"><span>Next</span>NL-to-SQL system with Google Gemini</a>
+</nav>
+</main>
+<footer class="site-footer">
+  <p>© Om Patel</p>
+  <nav aria-label="Contact links"><a href="https://github.com/OmPatel01" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:ompatel2587@gmail.com">Email</a></nav>
+</footer>
 </body>
 </html>

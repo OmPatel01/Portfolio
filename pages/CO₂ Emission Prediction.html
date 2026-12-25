@@ -4,96 +4,80 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CO₂ Emission Prediction — End-to-End MLOps Pipeline</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/project-detail.css">
-    <link rel="stylesheet" href="../assets/css/mobile-responsive.css">
-    <style>
-        .tldr-box {
-            background: linear-gradient(135deg, rgba(26,43,71,0.06), rgba(38,166,154,0.08));
-            border-left: 4px solid #26A69A;
-            border-radius: 8px;
-            padding: 1.2rem 1.5rem;
-            margin: 1.5rem 0 2rem;
-        }
-        .tldr-box h3 { font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: #26A69A; margin-bottom: 0.5rem; }
-        .tldr-box p { margin: 0; font-size: 0.97rem; color: #333; line-height: 1.65; }
-        .metrics-row {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            margin: 1.5rem 0;
-        }
-        .metric-chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 7px 14px;
-            background: #fff;
-            border: 1.5px solid rgba(38,166,154,0.35);
-            border-radius: 6px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: #1A2B47;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-        .metric-chip i { color: #26A69A; font-size: 0.8rem; }
-    </style>
+    <meta name="description" content="Hourly CO₂ emission prediction for steel production by Om Patel, using polynomial regression, Flask and Docker.">
+    <link rel="canonical" href="https://ompatel01.github.io/Portfolio/pages/CO%E2%82%82%20Emission%20Prediction.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Hourly CO₂ Emission Prediction — End-to-End MLOps Pipeline">
+    <meta property="og:description" content="Hourly CO₂ emission prediction for steel production by Om Patel, using polynomial regression, Flask and Docker.">
+    <meta property="og:url" content="https://ompatel01.github.io/Portfolio/pages/CO%E2%82%82%20Emission%20Prediction.html">
+    <meta property="og:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Hourly CO₂ Emission Prediction — End-to-End MLOps Pipeline",
+  "description": "Hourly CO₂ emission prediction for steel production by Om Patel, using polynomial regression, Flask and Docker.",
+  "url": "https://ompatel01.github.io/Portfolio/pages/CO%E2%82%82%20Emission%20Prediction.html",
+  "codeRepository": "https://github.com/OmPatel01/Co2-Emission-Prediction-MLOps",
+  "author": {
+    "@type": "Person",
+    "name": "Om Patel",
+    "url": "https://ompatel01.github.io/Portfolio/"
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
 </head>
 <body>
-    <div class="project-detail-container">
-        <div class="project-detail-header">
-            <button class="close-button" aria-label="Close project details">&times;</button>
-            <div class="project-detail-image">
-                <img class="responsive-image" src="../assets/images/project_images/predict_co2.jpg" alt="CO₂ Emission Prediction thumbnail">
-            </div>
-            <h1 class="project-detail-title">Hourly CO₂ Emission Prediction — End-to-End MLOps Pipeline</h1>
-        </div>
-        
-        <div class="project-detail-content">
+<header class="site-header">
+  <a href="../index.html" class="logo">Om Patel</a>
+  <nav class="page-nav" aria-label="Main"><a href="../index.html#work">Work</a><a href="all_projects.html" aria-current="true">Projects</a><a href="../index.html#contact">Contact</a></nav>
+</header>
+<main>
+<header class="case-head">
+<div>
+<h1>Hourly CO₂ emission prediction for steel manufacturing</h1>
+<p class="lead">Polynomial Regression model (degree 2, R² = 0.94) predicting hourly CO₂ emissions in steel manufacturing. Prototyped in Streamlit, then productionised via Flask REST API + Docker — deployed live on Render. PCA applied for dimensionality reduction and emission pattern visualisation.</p>
+<p class="stack">Machine Learning, Polynomial Regression, Dimensionality Reduction, Docker, Flask, MLOps, Sustainability</p>
+<p class="links"><a href="https://co2-emission-prediction-mlops.onrender.com" class="btn btn-teal" target="_blank" rel="noopener">Open live app</a>
+    <a href="https://github.com/OmPatel01/Co2-Emission-Prediction-MLOps" class="btn btn-navy" target="_blank" rel="noopener">Code on GitHub</a></p>
+</div>
+<div class="vis"><img src="../assets/images/project_images/co2_app.webp" width="1280" height="720" alt="CO₂ prediction form asking for hourly power readings"></div>
+</header>
+<ul class="facts">
+    <li>R² = 0.94</li>
+    <li>Live on Render</li>
+    <li>Dockerised</li>
+    <li>Steel manufacturing domain</li>
+</ul>
+<section class="sec">
+<h2>Project overview</h2>
+<div class="sec-body">
+<p>This project predicts hourly CO₂ emissions in steel manufacturing, helping businesses monitor and optimise production processes to reduce environmental impact. Accurate emission forecasting enables proactive compliance with regulatory standards and measurable improvements in sustainability across industrial operations.</p>
 
-            <!-- TL;DR -->
-            <div class="tldr-box">
-                <h3>TL;DR</h3>
-                <p>Polynomial Regression model (degree 2, R² = 0.94) predicting hourly CO₂ emissions in steel manufacturing. Prototyped in Streamlit, then productionised via Flask REST API + Docker — deployed live on Render. PCA applied for dimensionality reduction and emission pattern visualisation.</p>
-            </div>
+                <p>The modelling pipeline began with Polynomial Regression after linear regression left room to improve on the non-linear emission patterns in the data (Linear R² = 0.87 → Polynomial degree-2 R² = 0.94). PCA was applied to reduce dimensionality and surface the primary emission drivers visually before feature selection.</p>
 
-            <!-- Key Metrics -->
-            <div class="metrics-row">
-                <div class="metric-chip"><i class="fas fa-chart-line"></i> R² = 0.94</div>
-                <div class="metric-chip"><i class="fas fa-server"></i> Live on Render</div>
-                <div class="metric-chip"><i class="fas fa-docker"></i> Dockerised</div>
-                <div class="metric-chip"><i class="fas fa-industry"></i> Steel Manufacturing Domain</div>
-            </div>
-
-            <div class="project-tags">
-                <span class="project-tag">Machine Learning</span>
-                <span class="project-tag">Polynomial Regression</span>
-                <span class="project-tag">Dimensionality Reduction</span>
-                <span class="project-tag">Docker</span>
-                <span class="project-tag">Flask</span>
-                <span class="project-tag">MLOps</span>
-                <span class="project-tag">Sustainability</span>
-            </div>
-            
-            <div class="project-description">
-                <h2>Project Overview</h2>
-                <p>This project predicts <strong>hourly CO₂ emissions</strong> in steel manufacturing, helping businesses monitor and optimise production processes to reduce environmental impact. Accurate emission forecasting enables proactive compliance with <strong>regulatory standards</strong> and measurable improvements in <strong>sustainability</strong> across industrial operations.</p>
-
-                <p>The modelling pipeline began with <strong>Polynomial Regression</strong> after linear regression proved insufficient for capturing the non-linear emission patterns in the data (Linear R² = 0.71 → Polynomial degree-2 R² = 0.94). <strong>PCA</strong> was applied to reduce dimensionality and surface the primary emission drivers visually before feature selection.</p>
-
-                <p>The project followed a full MLOps lifecycle: prototyped with <strong>Streamlit</strong> for rapid validation, then productionised via <strong>Flask REST API</strong> and <strong>Docker</strong> for consistent, environment-independent deployment — and finally hosted live on <strong>Render</strong> for public API access.</p>
-
-                <h2>Key Insights</h2>
-                <ul>
-                    <li>Polynomial Regression (degree 2) achieved <strong>R² = 0.94</strong>, compared to <strong>R² = 0.71</strong> for linear — a 32% relative improvement in explained variance.</li>
-                    <li>PCA revealed that the first two principal components explain over <strong>78% of emission variance</strong>, confirming that a small number of production parameters drive most of the CO₂ output.</li>
+                <p>The project followed a full MLOps lifecycle: prototyped with Streamlit for rapid validation, then productionised via Flask REST API and Docker for consistent, environment-independent deployment — and finally hosted live on Render for public API access.</p>
+</div>
+</section>
+<section class="sec">
+<h2>Key insights</h2>
+<div class="sec-body">
+<ul>
+                    <li>Polynomial Regression (degree 2) achieved R² = 0.94, compared to R² = 0.87 for linear — an 8% relative improvement in explained variance.</li>
+                    <li>PCA keeps enough components to explain 95% of the variance in the input features before the regression step.</li>
                     <li>Accurate hourly predictions allow production teams to shift energy-intensive processes to off-peak windows, directly reducing avoidable emissions.</li>
-                    <li>Deploying as a <strong>REST API</strong> (not just a notebook or Streamlit app) means the model can be integrated into existing industrial monitoring systems without code changes.</li>
+                    <li>Deploying as a REST API (not just a notebook or Streamlit app) means the model can be integrated into existing industrial monitoring systems without code changes.</li>
                 </ul>
-                
-                <h2>Technical Implementation</h2>
-                <ul>
+</div>
+</section>
+<section class="sec">
+<h2>Technical implementation</h2>
+<div class="sec-body">
+<ul>
                     <li><strong>Data Preprocessing:</strong>
                         <ul>
                             <li>Aggregated raw sensor data to hourly intervals for consistent forecasting granularity.</li>
@@ -102,91 +86,66 @@
                     </li>
                     <li><strong>Modelling Approach:</strong>
                         <ul>
-                            <li>Benchmarked Linear Regression (R² = 0.71) — confirmed non-linearity in residual plots.</li>
-                            <li>Implemented Polynomial Regression (degree 2), achieving R² = 0.94. Degree 3 was tested but showed signs of overfitting on validation set.</li>
+                            <li>Benchmarked Linear Regression (R² = 0.87) — confirmed non-linearity in residual plots.</li>
+                            <li>Implemented Polynomial Regression (degree 2), achieving R² = 0.94.</li>
                         </ul>
                     </li>
                     <li><strong>MLOps & Deployment Pipeline:</strong>
                         <ul>
-                            <li><strong>Step 1 — Prototype:</strong> Rapid validation of model behaviour via Streamlit UI.</li>
-                            <li><strong>Step 2 — Productionise:</strong> Rebuilt as a Flask REST API with a <code>/predict</code> endpoint accepting JSON input.</li>
-                            <li><strong>Step 3 — Containerise:</strong> Dockerised the application for environment consistency — same behaviour locally and in production.</li>
-                            <li><strong>Step 4 — Deploy:</strong> Hosted on Render, publicly accessible via API.</li>
+                            <li><strong>Step 1, Prototype:</strong> Rapid validation of model behaviour via Streamlit UI.</li>
+                            <li><strong>Step 2, Productionise:</strong> Rebuilt as a Flask REST API with a <code>/predict</code> endpoint accepting JSON input.</li>
+                            <li><strong>Step 3, Containerise:</strong> Dockerised the application for environment consistency — same behaviour locally and in production.</li>
+                            <li><strong>Step 4, Deploy:</strong> Hosted on Render, publicly accessible via API.</li>
                         </ul>
                     </li>
-                </ul>    
-                
-                <h2>Live Preview</h2>
-                <div class="iframe-container">
-                    <div class="iframe-loading" id="iframe-loading">
-                        <div class="spinner"></div>
-                        <p>Loading preview… (Render free tier may take 30–60s to cold-start)</p>
-                    </div>
-                    <iframe src="https://co2-emission-prediction-mlops.onrender.com" width="100%" height="550" frameborder="0" onload="document.getElementById('iframe-loading').style.display='none';" onerror="handleIframeError()"></iframe>
-                </div>
-
-                <h2>Video Preview</h2>
-                <video width="100%" height="550" frameborder="0" controls>
+                </ul>
+</div>
+</section>
+<section class="sec">
+<h2>Live app</h2>
+<div class="sec-body">
+<p>The app runs on a free server, so it can take up to a minute to start.</p>
+                <iframe src="https://co2-emission-prediction-mlops.onrender.com" title="CO₂ emission prediction app" loading="lazy"></iframe>
+</div>
+</section>
+<section class="sec">
+<h2>Demo video</h2>
+<div class="sec-body">
+<video controls preload="none" width="1280" height="720" poster="../assets/images/project_images/co2_app.webp">
                     <source src="../assets/video/CO2 Emission Prediction.mp4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
-                
-                <h2>Key Learnings</h2>
-                <ul>
+</div>
+</section>
+<section class="sec">
+<h2>Key learnings</h2>
+<div class="sec-body">
+<ul>
                     <li><strong>The prototype-to-production gap is real:</strong> Streamlit is excellent for validating model behaviour quickly, but the architectural decision to rebuild as a Flask API (rather than deploying Streamlit directly) was correct — the API is now integrable into any system, not just a web browser.</li>
-                    <li><strong>Choosing polynomial degree is a bias-variance tradeoff decision:</strong> Degree 2 generalised well; degree 3 overfit. Cross-validation on a held-out time window — not random split — was essential because emission data has temporal structure.</li>
+                    <li><strong>Choosing polynomial degree is a bias-variance tradeoff decision:</strong> Degree 2 generalised well, with almost the same R² on training and test data (0.94). The current split is random. A split by time would be a stricter test, because emission data changes over time.</li>
                     <li><strong>PCA is a diagnostic tool, not just preprocessing:</strong> The visualisation of principal components revealed which production parameters cluster together, which informed feature grouping decisions before model training.</li>
                     <li><strong>Docker makes "works on my machine" obsolete:</strong> The containerised API ran identically in local dev, CI, and Render — zero environment debugging after containerisation.</li>
                 </ul>
-
-                <h2>Future Work</h2>
-                <ul>
-                    <li>Add <strong>time-series cross-validation</strong> (walk-forward validation) instead of random train/test split — emission data has temporal autocorrelation that random splits ignore.</li>
-                    <li>Evaluate <strong>gradient boosting models</strong> (XGBoost, LightGBM) against the polynomial baseline — they often handle non-linear tabular data better at scale.</li>
-                    <li>Add a <strong>monitoring endpoint</strong> to the Flask API that tracks prediction drift over time as new production data comes in.</li>
+</div>
+</section>
+<section class="sec">
+<h2>Future work</h2>
+<div class="sec-body">
+<ul>
+                    <li>Add time-series cross-validation (walk-forward validation) instead of random train/test split — emission data has temporal autocorrelation that random splits ignore.</li>
+                    <li>Evaluate gradient boosting models (XGBoost, LightGBM) against the polynomial baseline — they often handle non-linear tabular data better at scale.</li>
+                    <li>Add a monitoring endpoint to the Flask API that tracks prediction drift over time as new production data comes in.</li>
                 </ul>
-            </div>
-            
-            <div class="project-links">
-                <a href="https://co2-emission-prediction-mlops.onrender.com" class="btn btn-primary" target="_blank">View Live&nbsp;<i class="fa-solid fa-up-right-from-square"></i></a>
-                <a href="https://github.com/OmPatel01/Co2-Emission-Prediction-MLOps" class="btn btn-secondary" target="_blank">GitHub&nbsp;<i class="fab fa-github"></i></a>
-            </div>
-            
-            <div class="project-credit" style="margin-top:20px;">
-                <p>
-                    Built by <strong>Om Patel</strong> — ML Engineer & Data Scientist.<br>
-                    Explore more projects on my 
-                    <a href="https://ompatel01.github.io/Portfolio/" target="_blank">Portfolio</a>.
-                </p>
-            </div>
-        </div>
-        
-        <div class="project-navigation">
-            <a href="SQL AI Agent.html" class="nav-link prev-project">
-                <i class="fas fa-chevron-left"></i>
-                <span>Previous Project</span>
-            </a>
-            <a href="all_projects.html" class="nav-link all-projects">
-                <i class="fas fa-th-large"></i>
-                <span>All Projects</span>
-            </a>
-            <a href="Text Summarization.html" class="nav-link next-project">
-                <span>Next Project</span>
-                <i class="fas fa-chevron-right"></i>
-            </a>
-        </div>
-    </div>
-    
-    <script src="../assets/js/project_detail.js"></script>
-    <script>
-        function handleIframeError() {
-            const loadingElement = document.getElementById('iframe-loading');
-            loadingElement.innerHTML = '<p class="error-message">Preview could not be loaded. The API may be cold-starting — try the live link directly.</p>';
-            loadingElement.style.display = 'flex';
-        }
-        document.addEventListener('DOMContentLoaded', function() {
-            if (typeof hljs !== 'undefined') { hljs.highlightAll(); }
-        });
-    </script>
+</div>
+</section>
+<nav class="pager" aria-label="More projects">
+    <a href="SQL AI Agent.html"><span>Previous</span>NL-to-SQL system with Google Gemini</a>
+    <a href="Text Summarization.html"><span>Next</span>Text summarization using transformers</a>
+</nav>
+</main>
+<footer class="site-footer">
+  <p>© Om Patel</p>
+  <nav aria-label="Contact links"><a href="https://github.com/OmPatel01" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:ompatel2587@gmail.com">Email</a></nav>
+</footer>
 </body>
 </html>
