@@ -8,44 +8,140 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Om Patel",
-    "url": "https://ompatel01.github.io/Portfolio/",
-    "image": "https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg",
-    "sameAs": [
-      "https://www.linkedin.com/in/om-patel-tech/",
-      "https://github.com/OmPatel01"
-    ],
-    "jobTitle": "Risk Analytics Executive",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Mumbai",
-      "addressCountry": "India"
-    },
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Ecofy"
-    },
-    "knowsAbout": [
-      "AI Engineering",
-      "Machine Learning",
-      "Data Science",
-      "Risk Analytics",
-      "Credit Risk",
-      "Lending Analytics",
-      "Fintech",
-      "Generative AI",
-      "Large Language Models",
-      "Natural Language Processing",
-      "Predictive Modeling",
-      "Python",
-      "SQL"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://ompatel01.github.io/Portfolio/#website",
+        "url": "https://ompatel01.github.io/Portfolio/",
+        "name": "Om Patel",
+        "description": "Portfolio of Om Patel, Risk Analytics Executive at Ecofy in Mumbai",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://ompatel01.github.io/Portfolio/#person"
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://ompatel01.github.io/Portfolio/#profile",
+        "url": "https://ompatel01.github.io/Portfolio/",
+        "name": "Om Patel",
+        "isPartOf": {
+          "@id": "https://ompatel01.github.io/Portfolio/#website"
+        },
+        "dateModified": "2026-12-26",
+        "mainEntity": {
+          "@id": "https://ompatel01.github.io/Portfolio/#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://ompatel01.github.io/Portfolio/#person",
+        "name": "Om Patel",
+        "url": "https://ompatel01.github.io/Portfolio/",
+        "image": "https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg",
+        "description": "Om Patel turns complex data into tools that help people make better decisions. Risk Analytics Executive at Ecofy, Mumbai, who also builds AI projects.",
+        "email": "mailto:ompatel2587@gmail.com",
+        "jobTitle": "Risk Analytics Executive",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Ecofy"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Mumbai",
+          "addressCountry": "India"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Thakur College of Science and Commerce"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Mumbai"
+          }
+        ],
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "MSc in Data Science",
+            "credentialCategory": "degree",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Thakur College of Science and Commerce"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "BSc in Information Technology",
+            "credentialCategory": "degree",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "University of Mumbai"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Oracle Cloud Infrastructure Certified Generative AI Professional",
+            "credentialCategory": "certificate",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Oracle"
+            },
+            "url": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=C35883647B4A9FE1F59A2258486977F6C82C307A5CC940CAF5E8E49FB51A7AE8"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Building LLM Applications With Prompt Engineering",
+            "credentialCategory": "certificate",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "NVIDIA"
+            },
+            "url": "https://learn.nvidia.com/certificates?id=uyzSonXOR6CCFzivTbsLnw"
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "IBM Machine Learning",
+            "credentialCategory": "certificate",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "IBM"
+            },
+            "url": "https://www.coursera.org/account/accomplishments/professional-cert/WNN7EKXL9G8U"
+          }
+        ],
+        "knowsAbout": [
+          "Machine Learning",
+          "Data Science",
+          "Risk Analytics",
+          "Credit Risk",
+          "Lending Analytics",
+          "Generative AI",
+          "Large Language Models",
+          "Natural Language Processing",
+          "Predictive Modeling",
+          "MLOps",
+          "Python",
+          "SQL",
+          "PostgreSQL",
+          "FastAPI",
+          "XGBoost",
+          "PyTorch",
+          "Docker",
+          "Power BI"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/om-patel-tech/",
+          "https://github.com/OmPatel01"
+        ]
+      }
     ]
   }
   </script>
 
   <!-- OG / SEO meta -->
-  <meta name="description" content="Om Patel builds AI, machine learning and data systems in Mumbai. Risk Analytics Executive at Ecofy, with projects in LLM applications, NL-to-SQL, credit risk and MLOps.">
+  <meta name="description" content="Om Patel turns complex data into tools that help people make better decisions. Risk Analytics Executive at Ecofy, Mumbai, who also builds AI projects.">
   <meta name="keywords" content="Om Patel, AI Engineer Mumbai, ML Engineer Mumbai, Data Scientist Mumbai, Risk Analytics, Fintech, Green Lending, Credit Risk, Machine Learning Engineer, NLP, LLMs, Generative AI, Python, SQL, Portfolio">
   <meta name="author" content="Om Patel">
   <meta name="robots" content="index, follow">
@@ -53,7 +149,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="Om Patel | AI Engineer, Data Scientist & ML Engineer">
-  <meta property="og:description" content="Om Patel builds AI, machine learning and data systems in Mumbai. Risk Analytics Executive at Ecofy, with projects in LLM applications, NL-to-SQL, credit risk and MLOps.">
+  <meta property="og:description" content="Om Patel turns complex data into tools that help people make better decisions. Risk Analytics Executive at Ecofy, Mumbai, who also builds AI projects.">
   <meta property="og:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
   <meta property="og:image:alt" content="Portrait of Om Patel">
   <meta property="og:url" content="https://ompatel01.github.io/Portfolio/">
@@ -63,7 +159,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Om Patel | AI Engineer, Data Scientist & ML Engineer">
-  <meta name="twitter:description" content="Om Patel builds AI, machine learning and data systems in Mumbai. Risk Analytics Executive at Ecofy, with projects in LLM applications, NL-to-SQL, credit risk and MLOps.">
+  <meta name="twitter:description" content="Om Patel turns complex data into tools that help people make better decisions. Risk Analytics Executive at Ecofy, Mumbai, who also builds AI projects.">
   <meta name="twitter:image" content="https://ompatel01.github.io/Portfolio/assets/images/om-patel.jpg">
 
   <!-- Fonts -->
@@ -101,12 +197,15 @@
 <!-- ══════════ HERO ══════════ -->
 <section class="hero" id="hero">
   <div class="hero-text">
-    <h1>I’m Om Patel. I build AI, machine learning and data systems.</h1>
-    <p class="hero-value">I work in risk analytics at Ecofy in Mumbai, on bank statement analysis, reporting tools and credit risk data. My own projects include an LLM system that turns plain English into SQL.</p>
+    <h1>I’m Om Patel. I solve real-world problems with data and AI.</h1>
+    <p class="hero-value">I work in risk analytics at Ecofy in Mumbai, where I turn raw data into insights that help the business make decisions, and build data solutions it can rely on. Right now I’m working on my most exciting and challenging project yet: a bank statement analyser.</p>
     <p class="hero-open">Open to AI Engineer, Data Scientist and ML Engineer roles.</p>
     <p class="links">
-      <a href="#work" class="btn btn-teal">See my work</a>
-      <a href="#contact" class="btn btn-line">Get in touch</a>
+      <a href="#work" class="btn btn-teal">See what I’ve built</a>
+      <a href="#projects" class="btn btn-line">View my projects</a>
+    </p>
+    <p class="links">
+      <a href="#contact">Get in touch</a>
       <a href="https://github.com/OmPatel01" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="mailto:ompatel2587@gmail.com">Email</a>
@@ -117,11 +216,10 @@
 
 <!-- ══════════ WORK AT ECOFY ══════════ -->
 <section class="full" id="work">
-  <h2>Work at Ecofy</h2>
-  <p class="sub">Internal lending tools and credit risk work at a green lending NBFC.</p>
+  <h2>What I’ve built at Ecofy</h2>
   <div class="lead lead-work">
     <div>
-      <h3>Bank statement analysis for loan underwriting</h3>
+      <h3>Bank statement analysis for credit underwriting</h3>
       <p>Reads bank statement PDFs, checks the extracted data, categorises transactions and gives credit teams a customer-level view.</p>
       <p><strong>What I worked on:</strong> PDF extraction, validation, categorisation and the customer dashboard</p>
       <p class="links"><a class="btn btn-navy" href="pages/bank-statement-analysis-platform.html">See how it works</a></p>
@@ -165,76 +263,81 @@
   <h3 class="tl-title"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg>Experience</h3>
   <div class="tl">
     <article>
-      <div class="node" aria-hidden="true">
+      <div class="node">
         <span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17M3 21h18M9 7h1M14 7h1M9 11h1M14 11h1M10 21v-5h4v5"/></svg></span>
         <p><strong>Ecofy</strong>Risk analytics</p>
       </div>
-      <div class="job">
+      <details class="job" open>
+        <summary><span class="when">May 2026 to present</span><h4>Risk Analytics Executive</h4><span class="tog"></span></summary>
+        <div class="job-body">
         <div>
-          <p class="when">May 2026 to present</p>
-          <h4>Risk Analytics Executive</h4>
           <p class="org">Ecofy, Mumbai</p>
           <p>Risk and lending analytics at a green lending NBFC focused on EV and solar finance.</p>
           <ul>
-            <li>Building an internal platform that turns bank statement PDFs into categorised transactions for loan underwriting</li>
+            <li>Building an internal platform that turns bank statement PDFs into categorised transactions for credit underwriting</li>
             <li>Developed backend features and reports for a self-service reporting platform with FastAPI and PostgreSQL</li>
             <li>Current-to-bounce (C2B): data preparation, feature engineering, and creating training and testing sets</li>
+            <li>Carry out ad hoc risk analysis by combining loan book data, historical loan patterns and credit bureau data</li>
           </ul>
         </div>
-      </div>
+        </div>
+      </details>
     </article>
     <article>
-      <div class="node" aria-hidden="true">
+      <div class="node">
         <span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4M2 13v3M22 13v3M9 13v1M15 13v1M9 17h6"/></svg></span>
         <p><strong>Friday AI</strong>Data engineer</p>
       </div>
-      <div class="job">
+      <details class="job">
+        <summary><span class="when">Sep 2025 to Feb 2026</span><h4>Data Engineer, Generative AI and LLM Systems</h4><span class="tog"></span></summary>
+        <div class="job-body">
         <div>
-          <p class="when">Sep 2025 to Feb 2026</p>
-          <h4>Data Engineer, Generative AI and LLM Systems</h4>
           <p class="org">Friday AI, Hyderabad (remote)</p>
           <ul>
             <li>Contributed to the Adaptive Context Plugin (ACP), which manages LLM context and reduces token usage</li>
             <li>Validated pipeline behaviour on edge cases and long inputs of 10,000 to 17,000+ characters</li>
           </ul>
         </div>
-      </div>
+        </div>
+      </details>
     </article>
     <article>
-      <div class="node" aria-hidden="true">
+      <div class="node">
         <span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h12v11h-8M13 19h8"/><circle cx="6" cy="9" r="2.5"/><path d="M2 20v-2a4 4 0 0 1 8 0v2"/></svg></span>
         <p><strong>Thakur College</strong>Assistant professor</p>
       </div>
-      <div class="job">
+      <details class="job">
+        <summary><span class="when">Jun 2025 to Apr 2026</span><h4>Assistant Professor</h4><span class="tog"></span></summary>
+        <div class="job-body">
         <div>
-          <p class="when">Jun 2025 to Apr 2026</p>
-          <h4>Assistant Professor</h4>
           <p class="org">Thakur College of Science and Commerce, Mumbai</p>
           <ul>
             <li>Taught Business Intelligence, Applied Data Science, Big Data, SQL and Data Mining</li>
             <li>Mentored students on their final year projects</li>
           </ul>
         </div>
-      </div>
+        </div>
+      </details>
     </article>
   </div>
   <h3 class="tl-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 1.5 9.5 12 15l10.5-5.5zM6 12v5c3.5 2.7 8.5 2.7 12 0v-5M22.5 9.5V16"/></svg>Education</h3>
   <div class="tl tl-edu">
     <article>
-      <div class="node" aria-hidden="true">
+      <div class="node">
         <span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 1.5 9.5 12 15l10.5-5.5zM6 12v5c3.5 2.7 8.5 2.7 12 0v-5M22.5 9.5V16"/></svg></span>
         <p><strong>MSc</strong>Data Science</p>
       </div>
-      <div class="job">
+      <details class="job" open>
+        <summary><span class="when">Aug 2023 to Apr 2025</span><h4>MSc in Data Science</h4><span class="tog"></span></summary>
+        <div class="job-body">
         <div>
-          <p class="when">Aug 2023 to Apr 2025</p>
-          <h4>MSc in Data Science</h4>
           <p class="org">Thakur College of Science and Commerce</p>
           <p>CGPA 9.34 / 10</p>
           <p class="rank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v6a5 5 0 0 1-10 0zM7 6H3.5a4 4 0 0 0 4 5M17 6h3.5a4 4 0 0 1-4 5M12 15v5M8 20h8"/></svg><span>Secured <strong>1st rank</strong> in MSc Data Science</span></p>
         </div>
         <a href="assets/images/rank1.png" target="_blank" rel="noopener"><img src="assets/images/rank1.webp" width="630" height="640" alt="First rank in MSc Data Science, open full image" loading="lazy"></a>
-      </div>
+        </div>
+      </details>
     </article>
     <article>
       <div class="node" aria-hidden="true">
@@ -245,8 +348,7 @@
         <div>
           <p class="when">Aug 2020 to May 2023</p>
           <h4>BSc in Information Technology</h4>
-          <p class="org">University of Mumbai</p>
-          <p>CGPA 9.47 / 10</p>
+          <p class="org">University of Mumbai, CGPA 9.47 / 10</p>
         </div>
       </div>
     </article>
@@ -259,32 +361,59 @@
     <h2>My projects</h2>
     <a class="btn btn-teal" href="pages/all_projects.html">View all projects</a>
   </div>
+  <div class="lead lead-work">
+    <div>
+      <h3>NL-to-SQL system</h3>
+      <p>Turns a plain English question into a PostgreSQL query with Google Gemini. Every question passes three checks first, and only read-only queries can run.</p>
+      <p class="stack">Python, Google Gemini, FastAPI, PostgreSQL</p>
+      <p class="links"><a class="btn btn-navy" href="pages/SQL AI Agent.html">View project</a><a href="https://github.com/OmPatel01/nl2sql-agent" target="_blank" rel="noopener">Code</a></p>
+    </div>
+    <div class="statement">
+      <div class="query">
+        <p>Which 5 product categories sell the most?</p>
+        <ul aria-label="Checks the question passes"><li class="tag" style="--i:0">Basic rules</li><li class="tag" style="--i:1">Matches the database</li><li class="tag" style="--i:2">Intent</li></ul>
+        <pre><code>SELECT pc.category_name,
+  SUM(soi.quantity * soi.list_price
+    * (1 - soi.discount))
+  AS total_sales
+FROM production_categories AS pc
+JOIN production_products AS pp
+  ON pc.category_id = pp.category_id
+JOIN sales_order_items AS soi
+  ON pp.product_id = soi.product_id
+GROUP BY pc.category_name
+ORDER BY total_sales DESC
+LIMIT 5;</code></pre>
+      </div>
+      <small>Illustration of one question going through the system.</small>
+    </div>
+  </div>
   <div class="cards">
     <article>
-      <img src="assets/images/project_images/cedit_risk.jpeg" width="332" height="152" alt="Illustration of a person turning a dial from low to high risk">
+      <img src="assets/images/work/credit-risk-scale.svg" width="800" height="400" alt="Default risk scale from approve through review to reject, with a marker in the review band" loading="lazy">
       <div>
-        <h3>Credit risk platform</h3>
-        <p>Predicts default risk, sorts borrowers into approve, review or reject, and estimates expected credit loss. Includes Monte Carlo simulation and stress testing.</p>
+        <h3><a href="pages/Credit Risk Modelling.html">Credit risk platform</a></h3>
+        <p>Predicts default risk, sorts borrowers into approve, review or reject, and estimates expected credit loss.</p>
         <p class="stack">Logistic regression scorecard, XGBoost, FastAPI, MLflow</p>
-        <p class="links"><a class="btn btn-navy" href="pages/Credit Risk Modelling.html">View project</a><a href="https://credit-risk-modelling-two.vercel.app/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/OmPatel01/Credit-Risk-Modelling" target="_blank" rel="noopener">Code</a></p>
+        <p class="links"><a href="https://credit-risk-modelling-two.vercel.app/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/OmPatel01/Credit-Risk-Modelling" target="_blank" rel="noopener">Code</a></p>
       </div>
     </article>
     <article>
-      <img src="assets/images/project_images/sql_ai_agent.png" width="1064" height="603" alt="Diagram: a question becomes a prompt, the model writes SQL and the SQL runs on the database">
+      <img src="assets/images/work/co2-hourly-prediction.svg" width="800" height="400" alt="Line chart of hourly CO₂ that continues as a dotted predicted line" loading="lazy">
       <div>
-        <h3>NL-to-SQL system</h3>
-        <p>Turns a plain English question into a PostgreSQL query with Google Gemini. Every question passes three checks first, and only read-only queries can run.</p>
-        <p class="stack">Python, Google Gemini, FastAPI, PostgreSQL</p>
-        <p class="links"><a class="btn btn-navy" href="pages/SQL AI Agent.html">View project</a><a href="https://github.com/OmPatel01/nl2sql-agent" target="_blank" rel="noopener">Code</a></p>
-      </div>
-    </article>
-    <article>
-      <img src="assets/images/project_images/predict_co2.jpg" width="277" height="182" alt="Factory chimneys releasing smoke">
-      <div>
-        <h3>CO₂ prediction for steel production</h3>
+        <h3><a href="pages/CO₂ Emission Prediction.html">CO₂ prediction for steel production</a></h3>
         <p>Predicts hourly CO₂ emissions with polynomial regression, served by a Flask API in Docker and deployed on Render.</p>
         <p class="stack">Scikit-learn, Flask, Docker, MLOps pipeline</p>
-        <p class="links"><a class="btn btn-navy" href="pages/CO₂ Emission Prediction.html">View project</a><a href="https://co2-emission-prediction-mlops.onrender.com" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/OmPatel01/Co2-Emission-Prediction-MLOps" target="_blank" rel="noopener">Code</a></p>
+        <p class="links"><a href="https://co2-emission-prediction-mlops.onrender.com" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/OmPatel01/Co2-Emission-Prediction-MLOps" target="_blank" rel="noopener">Code</a></p>
+      </div>
+    </article>
+    <article>
+      <img src="assets/images/work/text-summarisation.svg" width="800" height="400" alt="A long page with key lines highlighted becomes a short summary" loading="lazy">
+      <div>
+        <h3><a href="pages/Text Summarization.html">Text summarisation</a></h3>
+        <p>Shortens long text, PDF and .txt files, either by rewriting it with BART or by picking out the key sentences with MiniLM.</p>
+        <p class="stack">Python, Hugging Face Transformers, BART, MiniLM</p>
+        <p class="links"><a href="https://github.com/OmPatel01/Generative-AI-Projects/tree/main/Text%20Summarization" target="_blank" rel="noopener">Code</a></p>
       </div>
     </article>
   </div>
@@ -299,6 +428,7 @@
         <ul>
           <li><img src="assets/icons/langchain.svg" alt="" width="26" height="26" loading="lazy">LangChain</li>
           <li><img src="assets/icons/hugging_face.svg" alt="" width="26" height="26" loading="lazy">Hugging Face</li>
+          <li><img src="assets/icons/gemini.svg" alt="" width="26" height="26" loading="lazy">Google Gemini</li>
           <li><img src="assets/icons/prompt engineering.png" alt="" width="26" height="26" loading="lazy">Prompt engineering</li>
         </ul>
       </div>
@@ -307,23 +437,26 @@
         <ul>
           <li><img src="assets/icons/python.svg" alt="" width="26" height="26" loading="lazy">Python</li>
           <li><img src="assets/icons/sql.svg" alt="" width="26" height="26" loading="lazy">SQL</li>
+          <li><img src="assets/icons/postgresql.svg" alt="" width="26" height="26" loading="lazy">PostgreSQL</li>
           <li><img src="assets/icons/pandas.svg" alt="" width="26" height="26" loading="lazy">Pandas</li>
           <li><img src="assets/icons/numpy.svg" alt="" width="26" height="26" loading="lazy">NumPy</li>
+          <li><img src="assets/icons/power-bi.png" alt="" width="26" height="26" loading="lazy">Power BI</li>
         </ul>
       </div>
       <div>
         <h3>Machine learning</h3>
         <ul>
           <li><img src="assets/icons/scikit-learn.svg" alt="" width="26" height="26" loading="lazy">Scikit-learn</li>
-          <li><img src="assets/icons/tensorflow.svg" alt="" width="26" height="26" loading="lazy">TensorFlow</li>
+          <li><img src="assets/icons/xgboost.svg" alt="" width="26" height="26" loading="lazy">XGBoost</li>
+          <li><img src="assets/icons/pytorch.svg" alt="" width="26" height="26" loading="lazy">PyTorch</li>
           <li><img src="assets/icons/matplotlib.svg" alt="" width="26" height="26" loading="lazy">Matplotlib</li>
-          <li><img src="assets/icons/seaborn.svg" alt="" width="26" height="26" loading="lazy">Seaborn</li>
         </ul>
       </div>
       <div>
         <h3>MLOps and deployment</h3>
         <ul>
           <li><img src="assets/icons/FastAPI.png" alt="" width="26" height="26" loading="lazy">FastAPI</li>
+          <li><img src="assets/icons/Flask.svg" alt="" width="26" height="26" loading="lazy">Flask</li>
           <li><img src="assets/icons/docker.svg" alt="" width="26" height="26" loading="lazy">Docker</li>
           <li><img src="assets/icons/mlflow.png" alt="" width="26" height="26" loading="lazy">MLflow</li>
           <li><img src="assets/icons/dvc.svg" alt="" width="26" height="26" loading="lazy">DVC</li>
@@ -360,21 +493,21 @@
   <article>
       <img src="assets/images/certificates/thumb-nvidia-llm.webp" alt="" loading="lazy">
       <div>
-        <h3>Building LLM Applications With Prompt Engineering</h3>
+        <h3><a href="https://learn.nvidia.com/certificates?id=uyzSonXOR6CCFzivTbsLnw" target="_blank" rel="noopener">Building LLM Applications With Prompt Engineering</a></h3>
         <p>NVIDIA</p>
       </div>
     </article>
   <article>
       <img src="assets/images/certificates/thumb-oci-genai.webp" alt="" loading="lazy">
       <div>
-        <h3>OCI Certified Generative AI Professional</h3>
+        <h3><a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C35883647B4A9FE1F59A2258486977F6C82C307A5CC940CAF5E8E49FB51A7AE8" target="_blank" rel="noopener">OCI Certified Generative AI Professional</a></h3>
         <p>Oracle</p>
       </div>
     </article>
   <article>
       <img src="assets/images/certificates/thumb-ibm-ml.webp" alt="" loading="lazy">
       <div>
-        <h3>IBM Machine Learning Professional Certificate</h3>
+        <h3><a href="https://www.coursera.org/account/accomplishments/professional-cert/WNN7EKXL9G8U" target="_blank" rel="noopener">IBM Machine Learning Professional Certificate</a></h3>
         <p>IBM on Coursera</p>
       </div>
     </article>
@@ -417,16 +550,9 @@
   <nav aria-label="Footer"><a href="https://github.com/OmPatel01" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" rel="noopener">LinkedIn</a><a href="#hero">Back to top</a></nav>
 </footer>
 
+<script src="assets/js/nav.js"></script>
 <script>
 document.getElementById('yr').textContent = new Date().getFullYear();
-
-/* Mobile menu */
-var tog=document.getElementById('mob-tog');
-var nav=document.getElementById('main-nav');
-function setNav(open){nav.classList.toggle('open',open);tog.setAttribute('aria-expanded',open);tog.textContent=open?'Close':'Menu';}
-tog.addEventListener('click',function(){setNav(!nav.classList.contains('open'));});
-nav.addEventListener('click',function(e){if(e.target.tagName==='A')setNav(false);});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){setNav(false);tog.focus();}});
 
 /* Highlight the current section in the menu */
 var secs=document.querySelectorAll('section[id]:not([hidden])');

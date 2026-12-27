@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="DM Sans, Segoe UI, Arial, sans-serif">
+<rect width="800" height="400" fill="#eef3f6"/>
+<rect x="50" y="30" width="700" height="340" rx="10" fill="#fff" stroke="#cbd6dd" stroke-width="1.5"/>
+<text x="86" y="80" font-size="28" fill="#1A2B47" font-weight="600" text-anchor="start">Average yearly charges</text>
+<text x="86" y="134" font-size="24" fill="#52606d" font-weight="600" text-anchor="start">Smoker, BMI 30+</text>
+<rect x="320" y="106" width="280" height="42" rx="4" fill="#1A2B47"/>
+<text x="612" y="136" font-size="26" fill="#1A2B47" font-weight="600" text-anchor="start">$42k</text>
+<text x="86" y="216" font-size="24" fill="#52606d" font-weight="600" text-anchor="start">Smoker, lower BMI</text>
+<rect x="320" y="188" width="144" height="42" rx="4" fill="#14756b"/>
+<text x="476" y="218" font-size="26" fill="#1A2B47" font-weight="600" text-anchor="start">$21k</text>
+<text x="86" y="298" font-size="24" fill="#52606d" font-weight="600" text-anchor="start">Non-smoker</text>
+<rect x="320" y="270" width="57" height="42" rx="4" fill="#8ccfc8"/>
+<text x="389" y="300" font-size="26" fill="#1A2B47" font-weight="600" text-anchor="start">$8k</text>
+</svg>

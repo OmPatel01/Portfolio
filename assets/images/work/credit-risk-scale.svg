@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="DM Sans, Segoe UI, Arial, sans-serif">
+<rect width="800" height="400" fill="#eef3f6"/>
+<rect x="50" y="50" width="700" height="300" rx="10" fill="#fff" stroke="#cbd6dd" stroke-width="1.5"/>
+<text x="90" y="108" font-size="28" fill="#1A2B47" font-weight="600">Default risk</text>
+<path d="M336 198C326 180 316 171 316 156a20 20 0 0 1 40 0C356 171 346 180 336 198z" fill="#1A2B47"/>
+<path d="M102 206H296V254H102a12 12 0 0 1-12-12V218a12 12 0 0 1 12-12z" fill="#14756b"/>
+<rect x="302" y="206" width="196" height="48" fill="#c98a1b"/>
+<path d="M504 206H698a12 12 0 0 1 12 12V242a12 12 0 0 1-12 12H504z" fill="#b03a2e"/>
+<g font-size="28" fill="#1A2B47" font-weight="600" text-anchor="middle"><text x="193" y="300">Approve</text><text x="400" y="300">Review</text><text x="607" y="300">Reject</text></g>
+</svg>

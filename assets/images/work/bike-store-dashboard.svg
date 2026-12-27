@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="DM Sans, Segoe UI, Arial, sans-serif">
+<rect width="800" height="400" fill="#eef3f6"/>
+<rect x="50" y="40" width="700" height="320" rx="10" fill="#fff" stroke="#cbd6dd" stroke-width="1.5"/>
+<path d="M50 96V50a10 10 0 0 1 10-10H740a10 10 0 0 1 10 10V96z" fill="#1A2B47"/>
+<text x="78" y="78" font-size="28" fill="#fff" font-weight="600" text-anchor="start">Bike store sales</text>
+<rect x="90" y="254" width="34" height="70" rx="3" fill="#8ccfc8"/>
+<rect x="142" y="220" width="34" height="104" rx="3" fill="#8ccfc8"/>
+<rect x="194" y="236" width="34" height="88" rx="3" fill="#8ccfc8"/>
+<rect x="246" y="182" width="34" height="142" rx="3" fill="#8ccfc8"/>
+<rect x="298" y="154" width="34" height="170" rx="3" fill="#14756b"/>
+<rect x="350" y="198" width="34" height="126" rx="3" fill="#8ccfc8"/>
+<path d="M80 326H400" stroke="#9fb0c0" stroke-width="2.5"/>
+<path d="M440 124V332" stroke="#dce3e8" stroke-width="2"/>
+<rect x="480" y="140" width="230" height="22" rx="4" fill="#eef3f6"/><rect x="480" y="140" width="230" height="22" rx="4" fill="#1A2B47"/>
+<rect x="480" y="190" width="230" height="22" rx="4" fill="#eef3f6"/><rect x="480" y="190" width="184" height="22" rx="4" fill="#9fb0c0"/>
+<rect x="480" y="240" width="230" height="22" rx="4" fill="#eef3f6"/><rect x="480" y="240" width="150" height="22" rx="4" fill="#9fb0c0"/>
+<rect x="480" y="290" width="230" height="22" rx="4" fill="#eef3f6"/><rect x="480" y="290" width="104" height="22" rx="4" fill="#9fb0c0"/>
+</svg>

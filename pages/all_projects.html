@@ -3,290 +3,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Om Patel — ML & Data Science Projects</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/css/all_projects.css">
-    <link rel="stylesheet" href="../assets/css/mobile-responsive.css">
+    <title>Projects | Om Patel</title>
+    <meta name="description" content="Eight projects by Om Patel in generative AI, machine learning and data analysis, including an NL-to-SQL system and a credit risk platform.">
+    <link rel="canonical" href="https://ompatel01.github.io/Portfolio/pages/all_projects.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
 </head>
-<body>
-    <main>
-        <section class="projects-section">
-            <div class="container">
-                <div class="section-header">
-                    <a href="../index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
-                    <div class="header-content">
-                        <h1 class="section-title">Om Patel — Projects</h1>
-                        <div class="section-divider"></div>
-                        <p class="section-subtitle">8 end-to-end ML & AI systems — from raw data to deployed APIs, dashboards, and LLM-powered tools</p>
-                    </div>
-                </div>
-
-                <div class="projects-grid" id="projects">
-
-                    <!-- 1. Credit Risk — STRONGEST -->
-                    <div class="project-card" data-tools="python, scikit-learn, fastapi, xgboost" data-techniques="machine-learning, predictive-modeling, classification, simulation" data-industry="finance">
-                        <div class="project-image">
-                            <img class="responsive-image" src="../assets/images/project_images/cedit_risk.jpeg" alt="Credit Risk Modelling Platform">
-                            <div class="project-overlay">
-                                <a href="Credit Risk Modelling.html" class="view-project">View Details</a>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title">Credit Risk Modeling & Decision Intelligence System</h3>
-                            <div class="project-tags">
-                                <span class="project-tag">Credit Risk</span>
-                                <span class="project-tag">XGBoost</span>
-                                <span class="project-tag">Monte Carlo</span>
-                                <span class="project-tag">FastAPI</span>
-                                <span class="project-tag">MLflow</span>
-                            </div>
-                            <p class="project-description">
-                                End-to-end credit risk platform on 30,000 records. WOE scorecard (champion) + XGBoost (challenger) tracked via MLflow. Monte Carlo simulation (500k scenarios) for VaR &amp; CVaR. Three-scenario stress testing — fully deployed FastAPI + HTML dashboard.
-                            </p>
-                            <div class="project-links">
-                                <a href="Credit Risk Modelling.html" class="btn btn-outline">View Project</a>
-                                <a href="https://github.com/OmPatel01/Credit-Risk-Modelling" class="btn btn-icon" target="_blank" aria-label="GitHub">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="credit-risk-modelling-two.vercel.app" class="btn btn-icon" target="_blank" aria-label="Live demo">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 2. SQL AI Agent -->
-                    <div class="project-card" data-tools="python, google-gemini, fastapi, postgresql, streamlit, asyncpg" data-techniques="natural-language-processing, generative-ai, llms, schema-aware-prompting" data-industry="productivity, ai">
-                        <div class="project-image">
-                            <img class="responsive-image" src="../assets/images/project_images/sql_ai_agent.png" alt="SQL AI Agent">
-                            <div class="project-overlay">
-                                <a href="SQL AI Agent.html" class="view-project">View Details</a>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title">AI-Powered NL-to-SQL System</h3>
-                            <div class="project-tags">
-                                <span class="project-tag">NLP</span>
-                                <span class="project-tag">Google Gemini</span>
-                                <span class="project-tag">FastAPI</span>
-                                <span class="project-tag">PostgreSQL</span>
-                                <span class="project-tag">Streamlit</span>
-                            </div>
-                            <p class="project-description">
-                                LLM-powered system converting natural language into safe, validated PostgreSQL queries via schema-aware prompting and a 3-layer validation pipeline. Backend-controlled SQL guardrails, async FastAPI, and on-demand cost-optimised LLM calls — zero SQL knowledge required.
-                            </p>
-                            <div class="project-links">
-                                <a href="SQL AI Agent.html" class="btn btn-outline">View Project</a>
-                                <a href="https://github.com/OmPatel01/nl2sql-agent" class="btn btn-icon" target="_blank" aria-label="GitHub">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 3. CO2 Emission -->
-                    <div class="project-card" data-tools="python, scikit-learn, flask, docker" data-techniques="machine-learning, predictive-modeling, regression, mlops" data-industry="manufacturing, environment">
-                        <div class="project-image">
-                            <img class="responsive-image" src="../assets/images/project_images/predict_co2.jpg" alt="CO2 Emission Prediction">
-                            <div class="project-overlay">
-                                <a href="CO₂ Emission Prediction.html" class="view-project">View Details</a>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title">Hourly CO₂ Emission Prediction — MLOps Pipeline</h3>
-                            <div class="project-tags">
-                                <span class="project-tag">Polynomial Regression</span>
-                                <span class="project-tag">Docker</span>
-                                <span class="project-tag">Flask API</span>
-                                <span class="project-tag">Render</span>
-                            </div>
-                            <p class="project-description">
-                                Polynomial Regression (degree 2, R² = 0.94) for industrial CO₂ emission forecasting in steel production. Containerised with Docker, served via Flask REST API — live on Render. PCA applied for feature reduction and emission pattern visualisation.
-                            </p>
-                            <div class="project-links">
-                                <a href="CO₂ Emission Prediction.html" class="btn btn-outline">View Project</a>
-                                <a href="https://github.com/OmPatel01/Co2-Emission-Prediction-MLOps" class="btn btn-icon" target="_blank" aria-label="GitHub">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="https://co2-emission-prediction-mlops.onrender.com" class="btn btn-icon" target="_blank" aria-label="Live demo">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 4. Text Summarization -->
-                    <div class="project-card" data-tools="python, nltk, transformers, streamlit, flask" data-techniques="transformers, natural-language-processing, deep-learning, generative-ai" data-industry="ai, productivity">
-                        <div class="project-image">
-                            <img class="responsive-image" src="../assets/images/project_images/text_summarization.png" alt="Text Summarization">
-                            <div class="project-overlay">
-                                <a href="Text Summarization.html" class="view-project">View Details</a>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title">Text Summarization Using Transformers</h3>
-                            <div class="project-tags">
-                                <span class="project-tag">BART</span>
-                                <span class="project-tag">MiniLM</span>
-                                <span class="project-tag">Abstractive</span>
-                                <span class="project-tag">Extractive</span>
-                                <span class="project-tag">HuggingFace</span>
-                            </div>
-                            <p class="project-description">
-                                Dual-mode summarisation: BART (facebook/bart-large-cnn) for abstractive and MiniLM + cosine similarity for extractive. Handles PDF &amp; .txt uploads. Chunking strategy for BART's 1024-token limit. ROUGE-1 = 0.44 evaluated on CNN/DailyMail.
-                            </p>
-                            <div class="project-links">
-                                <a href="Text Summarization.html" class="btn btn-outline">View Project</a>
-                                <a href="https://github.com/OmPatel01/Generative-AI-Projects/tree/main/Text%20Summarization" class="btn btn-icon" target="_blank" aria-label="GitHub">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 5. Image Colorization -->
-                    <div class="project-card" data-tools="python, pytorch" data-techniques="deep-learning, generative-ai, computer-vision, gans" data-industry="creative">
-                        <div class="project-image">
-                            <img class="responsive-image" src="../assets/images/project_images/image_colorization.png" alt="Image Colorization using GANs">
-                            <div class="project-overlay">
-                                <a href="Image Colorization.html" class="view-project">View Details</a>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title">Image Colorization using Conditional GANs (Pix2Pix)</h3>
-                            <div class="project-tags">
-                                <span class="project-tag">PyTorch</span>
-                                <span class="project-tag">Pix2Pix</span>
-                                <span class="project-tag">U-Net</span>
-                                <span class="project-tag">PatchGAN</span>
-                                <span class="project-tag">SSIM / PSNR</span>
-                            </div>
-                            <p class="project-description">
-                                Conditional GAN (U-Net generator + PatchGAN discriminator) trained on 8,000 COCO images. Achieves SSIM = 0.81 and PSNR = 27.4 dB. Combined L1 + adversarial loss — gradient clipping + StepLR for stable GAN training.
-                            </p>
-                            <div class="project-links">
-                                <a href="Image Colorization.html" class="btn btn-outline">View Project</a>
-                                <a href="https://github.com/OmPatel01/Computer-Vision/tree/main/Image%20Colorization%20using%20GANs" class="btn btn-icon" target="_blank" aria-label="GitHub">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 6. Medical Insurance -->
-                    <div class="project-card" data-tools="python, scikit-learn" data-techniques="machine-learning, predictive-modeling, regression" data-industry="healthcare">
-                        <div class="project-image">
-                            <img class="responsive-image" src="../assets/images/project_images/medical_insuarance.jpg" alt="Medical Insurance Cost Estimation">
-                            <div class="project-overlay">
-                                <a href="Medical Insurance Cost Estimation.html" class="view-project">View Details</a>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title">Medical Insurance Cost Estimation</h3>
-                            <div class="project-tags">
-                                <span class="project-tag">Polynomial Regression</span>
-                                <span class="project-tag">Feature Engineering</span>
-                                <span class="project-tag">R² = 0.81</span>
-                            </div>
-                            <p class="project-description">
-                                Polynomial regression (R² = 0.81 test) outperforms linear baseline (R² = 0.63) on 1,338 insurance records. Smokers pay 2.8× more on average. Southeast region shows highest charges at $14,735 — actionable for pricing strategy.
-                            </p>
-                            <div class="project-links">
-                                <a href="Medical Insurance Cost Estimation.html" class="btn btn-outline">View Project</a>
-                                <a href="https://github.com/OmPatel01/Machine-Learning-Projects/tree/main/Regression/Predicting%20Medical%20Insurance" class="btn btn-icon" target="_blank" aria-label="GitHub">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 7. Bank Customer Churn -->
-                    <div class="project-card" data-tools="python, scikit-learn" data-techniques="machine-learning, predictive-modeling, classification" data-industry="finance">
-                        <div class="project-image">
-                            <img class="responsive-image" src="../assets/images/project_images/bank_customer_churn.jpg" alt="Bank Customer Churn Prediction">
-                            <div class="project-overlay">
-                                <a href="Bank Customer Churn Prediction.html" class="view-project">View Details</a>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title">Bank Customer Churn Prediction</h3>
-                            <div class="project-tags">
-                                <span class="project-tag">Random Forest</span>
-                                <span class="project-tag">SMOTE</span>
-                                <span class="project-tag">Classification</span>
-                                <span class="project-tag">Class Imbalance</span>
-                            </div>
-                            <p class="project-description">
-                                Random Forest on 10,000 customers with 80:20 class imbalance. SMOTE vs class-weight adjustment compared — best config achieves F1 = 0.76 on churn class. Age, balance, and credit score identified as top three predictors.
-                            </p>
-                            <div class="project-links">
-                                <a href="Bank Customer Churn Prediction.html" class="btn btn-outline">View Project</a>
-                                <a href="https://github.com/OmPatel01/Machine-Learning-Projects/tree/main/Classisfication/Bank%20Customer%20Churn%20Prediction" class="btn btn-icon" target="_blank" aria-label="GitHub">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 8. Bike Store Power BI -->
-                    <div class="project-card" data-tools="powerbi" data-techniques="data-analysis, data-visualization" data-industry="retail">
-                        <div class="project-image">
-                            <img class="responsive-image" src="../assets/images/project_images/bike_store.jpg" alt="Bike Store Analysis Power BI">
-                            <div class="project-overlay">
-                                <a href="Bike Store Analysis Power BI.html" class="view-project">View Details</a>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h3 class="project-title">Bike Store Sales Analysis — Power BI Dashboard</h3>
-                            <div class="project-tags">
-                                <span class="project-tag">Power BI</span>
-                                <span class="project-tag">DAX</span>
-                                <span class="project-tag">Star Schema</span>
-                                <span class="project-tag">9 Tables</span>
-                            </div>
-                            <p class="project-description">
-                                3-page Power BI dashboard integrating 9 tables via star schema. DAX measures for revenue growth, customer LTV, and inventory turnover. Interactive slicers for time period, category, and location — surfaced top-performing stores and seasonal demand patterns.
-                            </p>
-                            <div class="project-links">
-                                <a href="Bike Store Analysis Power BI.html" class="btn btn-outline">View Project</a>
-                                <a href="https://github.com/OmPatel01/Data-Analysis-Projects/tree/main/Power%20BI%20Projects/Bike%20Store%20Analysis" class="btn btn-icon" target="_blank" aria-label="GitHub">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-
-                <!-- No pagination — all 8 projects shown -->
-                <div class="pagination" style="display:none;"></div>
-
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-left">
-                    <h3>Om Patel</h3>
-                    <p>ML Engineer & Data Scientist — building end-to-end AI systems.</p>
-                </div>
-                <div class="footer-right">
-                    <div class="social-links">
-                        <a href="https://github.com/OmPatel01" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                        <a href="mailto:ompatel2587@gmail.com" aria-label="Email"><i class="far fa-envelope"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; Om Patel. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="../assets/js/all_projects.js"></script>
+<body class="home">
+<header class="site-header">
+  <a href="../index.html" class="logo">Om Patel</a>
+  <button class="mob-tog" id="mob-tog" aria-expanded="false" aria-controls="main-nav">Menu</button>
+  <nav class="main-nav" id="main-nav" aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#timeline">Experience</a>
+      <a href="all_projects.html" aria-current="page">Projects</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="certificates.html">Certifications</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<section class="full list-page">
+  <h1>Projects</h1>
+  <div class="cards cards-lg">
+    <article>
+      <img src="../assets/images/work/nl-to-sql.svg" width="800" height="400" alt="A question in plain English becomes an SQL query">
+      <div>
+        <h2><a href="SQL AI Agent.html">NL-to-SQL system</a></h2>
+        <p>Turns a plain English question into a PostgreSQL query with Google Gemini.</p>
+        <p><strong>Safeguard:</strong> Every question passes three checks first, and only read-only queries can run</p>
+        <p class="stack">Python, Google Gemini, FastAPI, PostgreSQL</p>
+        <p class="links"><a href="https://github.com/OmPatel01/nl2sql-agent" target="_blank" rel="noopener">Code</a></p>
+      </div>
+    </article>
+    <article>
+      <img src="../assets/images/work/credit-risk-scale.svg" width="800" height="400" alt="Default risk scale from approve through review to reject, with a marker in the review band">
+      <div>
+        <h2><a href="Credit Risk Modelling.html">Credit risk platform</a></h2>
+        <p>Predicts default risk, sorts borrowers into approve, review or reject, and estimates expected credit loss.</p>
+        <p><strong>Scale:</strong> 30,000 records and 500,000 simulated loss scenarios</p>
+        <p class="stack">Logistic regression scorecard, XGBoost, FastAPI, MLflow</p>
+        <p class="links"><a href="https://credit-risk-modelling-two.vercel.app/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/OmPatel01/Credit-Risk-Modelling" target="_blank" rel="noopener">Code</a></p>
+      </div>
+    </article>
+  </div>
+  <div class="cards">
+    <article>
+      <img src="../assets/images/work/co2-hourly-prediction.svg" width="800" height="400" alt="Line chart of hourly CO₂ that continues as a dotted predicted line" loading="lazy">
+      <div>
+        <h2><a href="CO₂ Emission Prediction.html">CO₂ prediction for steel production</a></h2>
+        <p>Predicts the hourly CO₂ emissions of a steel plant.</p>
+        <p><strong>Result:</strong> R² of 0.94</p>
+        <p class="stack">Scikit-learn, Flask, Docker, MLOps pipeline</p>
+        <p class="links"><a href="https://co2-emission-prediction-mlops.onrender.com" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/OmPatel01/Co2-Emission-Prediction-MLOps" target="_blank" rel="noopener">Code</a></p>
+      </div>
+    </article>
+    <article>
+      <img src="../assets/images/work/text-summarisation.svg" width="800" height="400" alt="A long page with key lines highlighted becomes a short summary" loading="lazy">
+      <div>
+        <h2><a href="Text Summarization.html">Text summarisation</a></h2>
+        <p>Shortens long text, either by rewriting it or by picking out the key sentences.</p>
+        <p><strong>Accepts:</strong> Pasted text, PDF and .txt files</p>
+        <p class="stack">Hugging Face Transformers, BART, MiniLM</p>
+        <p class="links"><a href="https://github.com/OmPatel01/Generative-AI-Projects/tree/main/Text%20Summarization" target="_blank" rel="noopener">Code</a></p>
+      </div>
+    </article>
+    <article>
+      <img src="../assets/images/work/image-colourisation.svg" width="800" height="400" alt="A grey drawing of a house becomes a coloured one" loading="lazy">
+      <div>
+        <h2><a href="Image Colorization.html">Image colourisation</a></h2>
+        <p>Adds colour to black and white photos with a Pix2Pix GAN.</p>
+        <p><strong>Trained on:</strong> 8,000 photos from the COCO dataset</p>
+        <p class="stack">PyTorch, Pix2Pix, U-Net, PatchGAN</p>
+        <p class="links"><a href="https://github.com/OmPatel01/Computer-Vision/tree/main/Image%20Colorization%20using%20GANs" target="_blank" rel="noopener">Code</a></p>
+      </div>
+    </article>
+    <article>
+      <img src="../assets/images/work/customer-churn.svg" width="800" height="400" alt="Ten customers, two of them marked as leaving" loading="lazy">
+      <div>
+        <h2><a href="Bank Customer Churn Prediction.html">Bank customer churn</a></h2>
+        <p>Predicts which of 10,000 bank customers are likely to leave.</p>
+        <p><strong>Main finding:</strong> Over 80% of customers with three or four products left</p>
+        <p class="stack">Random Forest, SMOTE, Scikit-learn</p>
+        <p class="links"><a href="https://github.com/OmPatel01/Machine-Learning-Projects/tree/main/Classisfication/Bank%20Customer%20Churn%20Prediction" target="_blank" rel="noopener">Code</a></p>
+      </div>
+    </article>
+    <article>
+      <img src="../assets/images/work/insurance-charges.svg" width="800" height="400" alt="Bar chart of average yearly charges: smokers with BMI 30 or more 42 thousand dollars, other smokers 21 thousand, non-smokers 8 thousand" loading="lazy">
+      <div>
+        <h2><a href="Medical Insurance Cost Estimation.html">Medical insurance costs</a></h2>
+        <p>Estimates a person’s yearly insurance charges from details such as smoking and BMI.</p>
+        <p><strong>Result:</strong> R² of 0.83 on test data, against 0.74 for a linear model</p>
+        <p class="stack">Polynomial regression, Scikit-learn</p>
+        <p class="links"><a href="https://github.com/OmPatel01/Machine-Learning-Projects/tree/main/Regression/Predicting%20Medical%20Insurance" target="_blank" rel="noopener">Code</a></p>
+      </div>
+    </article>
+    <article>
+      <img src="../assets/images/work/bike-store-dashboard.svg" width="800" height="400" alt="Sales dashboard with a column chart and a ranked bar chart" loading="lazy">
+      <div>
+        <h2><a href="Bike Store Analysis Power BI.html">Bike store sales dashboard</a></h2>
+        <p>A three-page report on sales, customers and products for a bike store.</p>
+        <p><strong>Data:</strong> Nine linked tables</p>
+        <p class="stack">Power BI, DAX</p>
+        <p class="links"><a href="https://github.com/OmPatel01/Data-Analysis-Projects/tree/main/Power%20BI%20Projects/Bike%20Store%20Analysis" target="_blank" rel="noopener">Code</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="full pale">
+  <h2>Want to work on a project together?</h2>
+  <p class="collab">I’m open to project collaborations. Message me on LinkedIn or send me an email.</p>
+  <p class="links"><a class="btn btn-navy" href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" rel="noopener">Message me on LinkedIn</a><a href="mailto:ompatel2587@gmail.com">ompatel2587@gmail.com</a></p>
+</section>
+</main>
+<footer class="site-footer">
+  <p>© Om Patel</p>
+  <nav aria-label="Contact links"><a href="https://github.com/OmPatel01" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/om-patel-tech/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:ompatel2587@gmail.com">Email</a></nav>
+</footer>
+<script src="../assets/js/nav.js"></script>
 </body>
 </html>
