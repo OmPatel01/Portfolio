@@ -13,6 +13,9 @@
 .home { --third: calc((100% - 2 * var(--gap3)) / 3); --side: max(clamp(1.25rem, 5vw, 5rem), (100vw - 1120px) / 2); }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 64px; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+/* Hide the page scrollbar; the page still scrolls by wheel, touch and keyboard */
+html { scrollbar-width: none; }
+html::-webkit-scrollbar { display: none; }
 body { font: 400 1.0625rem/1.6 var(--fb); color: var(--text); background: #fff; overflow-wrap: break-word; }
 img, svg, video, iframe { display: block; max-width: 100%; }
 img, svg { height: auto; }
